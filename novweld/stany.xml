@@ -875,7 +875,7 @@
     <sku>SP100W16</sku>
     <name>Elektroda wolframowa (WP zielona) - 1.6 × 175 mm</name>
     <ean>5900391200230</ean>
-    <quantity>170</quantity>
+    <quantity>120</quantity>
     <price>25.19</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -885,7 +885,7 @@
     <sku>SP100W16</sku>
     <name>Elektroda wolframowa (WP zielona) - 1.6 × 175 mm</name>
     <ean>5900391200230</ean>
-    <quantity>170</quantity>
+    <quantity>120</quantity>
     <price>25.19</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -895,7 +895,7 @@
     <sku>SP100W16</sku>
     <name>Elektroda wolframowa (WP zielona) - 1.6 × 175 mm</name>
     <ean>5900391200230</ean>
-    <quantity>170</quantity>
+    <quantity>120</quantity>
     <price>25.19</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -905,7 +905,7 @@
     <sku>SP100W16</sku>
     <name>Elektroda wolframowa (WP zielona) - 1.6 × 175 mm</name>
     <ean>5900391200230</ean>
-    <quantity>170</quantity>
+    <quantity>120</quantity>
     <price>25.19</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -2775,7 +2775,7 @@
     <sku>SP130-01-004</sku>
     <name>Płyn antyodpryskowy 1l z rozpylaczem</name>
     <ean>5900391226032</ean>
-    <quantity>204</quantity>
+    <quantity>194</quantity>
     <price>47.89</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -3185,7 +3185,7 @@
     <sku>SP125-00-185</sku>
     <name>Termokredka SPARTUS® 185 °C [ 365 °F ]</name>
     <ean>5900391225554</ean>
-    <quantity>20</quantity>
+    <quantity>1</quantity>
     <price>105.67</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -4095,7 +4095,7 @@
     <sku>NW18CGG</sku>
     <name>Izolator teflonowy [do palnika 17/18/26] - krótka soczewka</name>
     <ean>5900391221501</ean>
-    <quantity>108</quantity>
+    <quantity>56</quantity>
     <price>25.12</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -4345,7 +4345,7 @@
     <sku>SPP25-13-400</sku>
     <name>Uchwyt ręczny MIG 250 4m seria SPARTUS Pro</name>
     <ean>5900391200841</ean>
-    <quantity>34</quantity>
+    <quantity>32</quantity>
     <price>481.27</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -4385,7 +4385,7 @@
     <sku>SPE15-11-300</sku>
     <name>Uchwyt ręczny MIG 150 3m seria SPARTUS Easy</name>
     <ean>5900391200537</ean>
-    <quantity>66</quantity>
+    <quantity>61</quantity>
     <price>163.94</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -4395,7 +4395,7 @@
     <sku>SPE15-11-500</sku>
     <name>Uchwyt ręczny MIG 150 5m seria SPARTUS Easy</name>
     <ean>5900391200551</ean>
-    <quantity>10</quantity>
+    <quantity>0</quantity>
     <price>221.89</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -6725,7 +6725,7 @@
     <sku>080-10-901-ET</sku>
     <name>Osłona zewnętrzna filtra przyłbicy [transparentna]</name>
     <ean>5900391011829</ean>
-    <quantity>5653</quantity>
+    <quantity>5599</quantity>
     <price>19.96</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -7525,7 +7525,7 @@
     <sku>SP010-30-004</sku>
     <name>Kątownik 175x50x175 otwór/otwór</name>
     <ean>5900391231944</ean>
-    <quantity>70</quantity>
+    <quantity>66</quantity>
     <price>270.08</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -7535,7 +7535,7 @@
     <sku>SP010-30-004</sku>
     <name>Kątownik 175x50x175 otwór/otwór</name>
     <ean>5900391231944</ean>
-    <quantity>70</quantity>
+    <quantity>66</quantity>
     <price>270.08</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -7545,7 +7545,7 @@
     <sku>SP010-30-004</sku>
     <name>Kątownik 175x50x175 otwór/otwór</name>
     <ean>5900391231944</ean>
-    <quantity>70</quantity>
+    <quantity>66</quantity>
     <price>270.08</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -7555,7 +7555,7 @@
     <sku>SP010-30-004</sku>
     <name>Kątownik 175x50x175 otwór/otwór</name>
     <ean>5900391231944</ean>
-    <quantity>70</quantity>
+    <quantity>66</quantity>
     <price>270.08</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -7565,7 +7565,7 @@
     <sku>SP010-30-004</sku>
     <name>Kątownik 175x50x175 otwór/otwór</name>
     <ean>5900391231944</ean>
-    <quantity>70</quantity>
+    <quantity>66</quantity>
     <price>270.08</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -7575,7 +7575,7 @@
     <sku>SP010-30-004</sku>
     <name>Kątownik 175x50x175 otwór/otwór</name>
     <ean>5900391231944</ean>
-    <quantity>70</quantity>
+    <quantity>66</quantity>
     <price>270.08</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -7585,7 +7585,7 @@
     <sku>SP010-30-004</sku>
     <name>Kątownik 175x50x175 otwór/otwór</name>
     <ean>5900391231944</ean>
-    <quantity>70</quantity>
+    <quantity>66</quantity>
     <price>270.08</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -7595,7 +7595,7 @@
     <sku>SP010-30-004</sku>
     <name>Kątownik 175x50x175 otwór/otwór</name>
     <ean>5900391231944</ean>
-    <quantity>70</quantity>
+    <quantity>66</quantity>
     <price>270.08</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -7605,7 +7605,7 @@
     <sku>SP010-30-004</sku>
     <name>Kątownik 175x50x175 otwór/otwór</name>
     <ean>5900391231944</ean>
-    <quantity>70</quantity>
+    <quantity>66</quantity>
     <price>270.08</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -7615,7 +7615,7 @@
     <sku>SP010-30-004</sku>
     <name>Kątownik 175x50x175 otwór/otwór</name>
     <ean>5900391231944</ean>
-    <quantity>70</quantity>
+    <quantity>66</quantity>
     <price>270.08</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -7765,7 +7765,7 @@
     <sku>SP010-31-004</sku>
     <name>Kątownik płaski 175x175x25</name>
     <ean>5900391232019</ean>
-    <quantity>104</quantity>
+    <quantity>100</quantity>
     <price>311.67</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -7775,7 +7775,7 @@
     <sku>SP010-31-004</sku>
     <name>Kątownik płaski 175x175x25</name>
     <ean>5900391232019</ean>
-    <quantity>104</quantity>
+    <quantity>100</quantity>
     <price>311.67</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -7785,7 +7785,7 @@
     <sku>SP010-31-004</sku>
     <name>Kątownik płaski 175x175x25</name>
     <ean>5900391232019</ean>
-    <quantity>104</quantity>
+    <quantity>100</quantity>
     <price>311.67</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -7795,7 +7795,7 @@
     <sku>SP010-31-004</sku>
     <name>Kątownik płaski 175x175x25</name>
     <ean>5900391232019</ean>
-    <quantity>104</quantity>
+    <quantity>100</quantity>
     <price>311.67</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -7845,7 +7845,7 @@
     <sku>SP010-50-001</sku>
     <name>Stoper 150x50x25</name>
     <ean>5900391232149</ean>
-    <quantity>144</quantity>
+    <quantity>140</quantity>
     <price>114.14</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -7855,7 +7855,7 @@
     <sku>SP010-50-001</sku>
     <name>Stoper 150x50x25</name>
     <ean>5900391232149</ean>
-    <quantity>144</quantity>
+    <quantity>140</quantity>
     <price>114.14</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -7865,7 +7865,7 @@
     <sku>SP010-50-001</sku>
     <name>Stoper 150x50x25</name>
     <ean>5900391232149</ean>
-    <quantity>144</quantity>
+    <quantity>140</quantity>
     <price>114.14</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -7875,7 +7875,7 @@
     <sku>SP010-50-001</sku>
     <name>Stoper 150x50x25</name>
     <ean>5900391232149</ean>
-    <quantity>144</quantity>
+    <quantity>140</quantity>
     <price>114.14</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -7925,7 +7925,7 @@
     <sku>SP010-50-007</sku>
     <name>Stoper 100x50x25</name>
     <ean>5900391232194</ean>
-    <quantity>100</quantity>
+    <quantity>96</quantity>
     <price>96.69</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -7935,7 +7935,7 @@
     <sku>SP010-50-007</sku>
     <name>Stoper 100x50x25</name>
     <ean>5900391232194</ean>
-    <quantity>100</quantity>
+    <quantity>96</quantity>
     <price>96.69</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -7945,7 +7945,7 @@
     <sku>SP010-50-007</sku>
     <name>Stoper 100x50x25</name>
     <ean>5900391232194</ean>
-    <quantity>100</quantity>
+    <quantity>96</quantity>
     <price>96.69</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -7955,7 +7955,7 @@
     <sku>SP010-50-007</sku>
     <name>Stoper 100x50x25</name>
     <ean>5900391232194</ean>
-    <quantity>100</quantity>
+    <quantity>96</quantity>
     <price>96.69</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -7965,7 +7965,7 @@
     <sku>SP010-50-007A</sku>
     <name>Stoper 100x50x25</name>
     <ean>5900391232200</ean>
-    <quantity>65</quantity>
+    <quantity>61</quantity>
     <price>114.14</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -7975,7 +7975,7 @@
     <sku>SP010-50-007A</sku>
     <name>Stoper 100x50x25</name>
     <ean>5900391232200</ean>
-    <quantity>65</quantity>
+    <quantity>61</quantity>
     <price>114.14</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -7985,7 +7985,7 @@
     <sku>SP010-50-007A</sku>
     <name>Stoper 100x50x25</name>
     <ean>5900391232200</ean>
-    <quantity>65</quantity>
+    <quantity>61</quantity>
     <price>114.14</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -7995,7 +7995,7 @@
     <sku>SP010-50-007A</sku>
     <name>Stoper 100x50x25</name>
     <ean>5900391232200</ean>
-    <quantity>65</quantity>
+    <quantity>61</quantity>
     <price>114.14</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -8005,7 +8005,7 @@
     <sku>SP010-60-102</sku>
     <name>Trzpień mocujący z łbem stożkowym fi 28x75mm</name>
     <ean>5900391232286</ean>
-    <quantity>41</quantity>
+    <quantity>31</quantity>
     <price>145.33</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -8015,7 +8015,7 @@
     <sku>SP010-60-102</sku>
     <name>Trzpień mocujący z łbem stożkowym fi 28x75mm</name>
     <ean>5900391232286</ean>
-    <quantity>41</quantity>
+    <quantity>31</quantity>
     <price>145.33</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -8025,7 +8025,7 @@
     <sku>SP010-60-102</sku>
     <name>Trzpień mocujący z łbem stożkowym fi 28x75mm</name>
     <ean>5900391232286</ean>
-    <quantity>41</quantity>
+    <quantity>31</quantity>
     <price>145.33</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -8035,7 +8035,7 @@
     <sku>SP010-60-102</sku>
     <name>Trzpień mocujący z łbem stożkowym fi 28x75mm</name>
     <ean>5900391232286</ean>
-    <quantity>41</quantity>
+    <quantity>31</quantity>
     <price>145.33</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -8455,7 +8455,7 @@
     <sku>SP010-70-012</sku>
     <name>Zacisk śrubowy 90st. z uchwytem obrotowym 300x150</name>
     <ean>5900391242797</ean>
-    <quantity>49</quantity>
+    <quantity>39</quantity>
     <price>207.70</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -8475,7 +8475,7 @@
     <sku>SP010-71-001</sku>
     <name>[OUTLET] Docisk pionowy z blokiem okrągłym 200x100x50</name>
     <ean>5900391242872</ean>
-    <quantity>32</quantity>
+    <quantity>28</quantity>
     <price>207.70</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -8485,7 +8485,7 @@
     <sku>SP010-71-001</sku>
     <name>[OUTLET] Docisk pionowy z blokiem okrągłym 200x100x50</name>
     <ean>5900391242872</ean>
-    <quantity>32</quantity>
+    <quantity>28</quantity>
     <price>207.70</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -8495,7 +8495,7 @@
     <sku>SP010-71-001</sku>
     <name>[OUTLET] Docisk pionowy z blokiem okrągłym 200x100x50</name>
     <ean>5900391242872</ean>
-    <quantity>32</quantity>
+    <quantity>28</quantity>
     <price>207.70</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -8505,7 +8505,7 @@
     <sku>SP010-71-001</sku>
     <name>[OUTLET] Docisk pionowy z blokiem okrągłym 200x100x50</name>
     <ean>5900391242872</ean>
-    <quantity>32</quantity>
+    <quantity>28</quantity>
     <price>207.70</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -8515,7 +8515,7 @@
     <sku>SP010-71-002</sku>
     <name>Docisk przegubowy poziomy z blokiem okrągłym 200x150x50</name>
     <ean>5900391242889</ean>
-    <quantity>55</quantity>
+    <quantity>51</quantity>
     <price>207.70</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -8525,7 +8525,7 @@
     <sku>SP010-71-002</sku>
     <name>Docisk przegubowy poziomy z blokiem okrągłym 200x150x50</name>
     <ean>5900391242889</ean>
-    <quantity>55</quantity>
+    <quantity>51</quantity>
     <price>207.70</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -8535,7 +8535,7 @@
     <sku>SP010-71-002</sku>
     <name>Docisk przegubowy poziomy z blokiem okrągłym 200x150x50</name>
     <ean>5900391242889</ean>
-    <quantity>55</quantity>
+    <quantity>51</quantity>
     <price>207.70</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -8545,7 +8545,7 @@
     <sku>SP010-71-002</sku>
     <name>Docisk przegubowy poziomy z blokiem okrągłym 200x150x50</name>
     <ean>5900391242889</ean>
-    <quantity>55</quantity>
+    <quantity>51</quantity>
     <price>207.70</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -8555,7 +8555,7 @@
     <sku>SP010-71-003</sku>
     <name>Docisk poziomy z blokiem okrągłym 200x150x50</name>
     <ean>5900391242896</ean>
-    <quantity>75</quantity>
+    <quantity>71</quantity>
     <price>207.70</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -8565,7 +8565,7 @@
     <sku>SP010-71-003</sku>
     <name>Docisk poziomy z blokiem okrągłym 200x150x50</name>
     <ean>5900391242896</ean>
-    <quantity>75</quantity>
+    <quantity>71</quantity>
     <price>207.70</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -8575,7 +8575,7 @@
     <sku>SP010-71-003</sku>
     <name>Docisk poziomy z blokiem okrągłym 200x150x50</name>
     <ean>5900391242896</ean>
-    <quantity>75</quantity>
+    <quantity>71</quantity>
     <price>207.70</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -8585,7 +8585,7 @@
     <sku>SP010-71-003</sku>
     <name>Docisk poziomy z blokiem okrągłym 200x150x50</name>
     <ean>5900391242896</ean>
-    <quantity>75</quantity>
+    <quantity>71</quantity>
     <price>207.70</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -8595,7 +8595,7 @@
     <sku>SP010-71-004</sku>
     <name>[OUTLET] Docisk pionowy z blokiem kwadratowym 200x100x50</name>
     <ean>5900391242902</ean>
-    <quantity>29</quantity>
+    <quantity>25</quantity>
     <price>207.70</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -8605,7 +8605,7 @@
     <sku>SP010-71-004</sku>
     <name>[OUTLET] Docisk pionowy z blokiem kwadratowym 200x100x50</name>
     <ean>5900391242902</ean>
-    <quantity>29</quantity>
+    <quantity>25</quantity>
     <price>207.70</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -8615,7 +8615,7 @@
     <sku>SP010-71-004</sku>
     <name>[OUTLET] Docisk pionowy z blokiem kwadratowym 200x100x50</name>
     <ean>5900391242902</ean>
-    <quantity>29</quantity>
+    <quantity>25</quantity>
     <price>207.70</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -8625,7 +8625,7 @@
     <sku>SP010-71-004</sku>
     <name>[OUTLET] Docisk pionowy z blokiem kwadratowym 200x100x50</name>
     <ean>5900391242902</ean>
-    <quantity>29</quantity>
+    <quantity>25</quantity>
     <price>207.70</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -8635,7 +8635,7 @@
     <sku>SP010-71-005</sku>
     <name>Docisk przegubowy poziomy z blokiem kwadratowym 200x100x50</name>
     <ean>5900391242919</ean>
-    <quantity>87</quantity>
+    <quantity>83</quantity>
     <price>207.70</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -8645,7 +8645,7 @@
     <sku>SP010-71-005</sku>
     <name>Docisk przegubowy poziomy z blokiem kwadratowym 200x100x50</name>
     <ean>5900391242919</ean>
-    <quantity>87</quantity>
+    <quantity>83</quantity>
     <price>207.70</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -8655,7 +8655,7 @@
     <sku>SP010-71-005</sku>
     <name>Docisk przegubowy poziomy z blokiem kwadratowym 200x100x50</name>
     <ean>5900391242919</ean>
-    <quantity>87</quantity>
+    <quantity>83</quantity>
     <price>207.70</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -8665,7 +8665,7 @@
     <sku>SP010-71-005</sku>
     <name>Docisk przegubowy poziomy z blokiem kwadratowym 200x100x50</name>
     <ean>5900391242919</ean>
-    <quantity>87</quantity>
+    <quantity>83</quantity>
     <price>207.70</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -9105,7 +9105,7 @@
     <sku>080-10-330XT</sku>
     <name>Przyłbica SPARTUS® Pro 330XT z filtrem true color</name>
     <ean>5900391242131</ean>
-    <quantity>81</quantity>
+    <quantity>55</quantity>
     <price>546.93</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -9895,7 +9895,7 @@
     <sku>NW17-33D10-24-kpl</sku>
     <name>QUARTZSYSTEM – soczewka wersja krótka 17/18/26 [na elektrodę 2.4mm]</name>
     <ean>5900391000373</ean>
-    <quantity>68</quantity>
+    <quantity>65</quantity>
     <price>61.88</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -10595,7 +10595,7 @@
     <sku>SP010-30-005</sku>
     <name>[OUTLET] Kątownik 175x50x75mm otwór/slot</name>
     <ean>5900391231951</ean>
-    <quantity>133</quantity>
+    <quantity>129</quantity>
     <price>270.08</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -10605,7 +10605,7 @@
     <sku>SP010-30-005</sku>
     <name>[OUTLET] Kątownik 175x50x75mm otwór/slot</name>
     <ean>5900391231951</ean>
-    <quantity>133</quantity>
+    <quantity>129</quantity>
     <price>270.08</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -10615,7 +10615,7 @@
     <sku>SP010-30-005</sku>
     <name>[OUTLET] Kątownik 175x50x75mm otwór/slot</name>
     <ean>5900391231951</ean>
-    <quantity>133</quantity>
+    <quantity>129</quantity>
     <price>270.08</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -10625,7 +10625,7 @@
     <sku>SP010-30-005</sku>
     <name>[OUTLET] Kątownik 175x50x75mm otwór/slot</name>
     <ean>5900391231951</ean>
-    <quantity>133</quantity>
+    <quantity>129</quantity>
     <price>270.08</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -10635,7 +10635,7 @@
     <sku>SP010-30-005</sku>
     <name>[OUTLET] Kątownik 175x50x75mm otwór/slot</name>
     <ean>5900391231951</ean>
-    <quantity>133</quantity>
+    <quantity>129</quantity>
     <price>270.08</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -10645,7 +10645,7 @@
     <sku>SP010-30-005</sku>
     <name>[OUTLET] Kątownik 175x50x75mm otwór/slot</name>
     <ean>5900391231951</ean>
-    <quantity>133</quantity>
+    <quantity>129</quantity>
     <price>270.08</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -10655,7 +10655,7 @@
     <sku>SP010-30-005</sku>
     <name>[OUTLET] Kątownik 175x50x75mm otwór/slot</name>
     <ean>5900391231951</ean>
-    <quantity>133</quantity>
+    <quantity>129</quantity>
     <price>270.08</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -10665,7 +10665,7 @@
     <sku>SP010-30-005</sku>
     <name>[OUTLET] Kątownik 175x50x75mm otwór/slot</name>
     <ean>5900391231951</ean>
-    <quantity>133</quantity>
+    <quantity>129</quantity>
     <price>270.08</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -10675,7 +10675,7 @@
     <sku>SP010-30-005</sku>
     <name>[OUTLET] Kątownik 175x50x75mm otwór/slot</name>
     <ean>5900391231951</ean>
-    <quantity>133</quantity>
+    <quantity>129</quantity>
     <price>270.08</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -10685,7 +10685,7 @@
     <sku>SP010-30-005</sku>
     <name>[OUTLET] Kątownik 175x50x75mm otwór/slot</name>
     <ean>5900391231951</ean>
-    <quantity>133</quantity>
+    <quantity>129</quantity>
     <price>270.08</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -10925,7 +10925,7 @@
     <sku>54CD16</sku>
     <name>CUPSYSTEM dysza gazowa #16 (dysza gazowa + 2x sitko)</name>
     <ean>5900391243183</ean>
-    <quantity>119</quantity>
+    <quantity>112</quantity>
     <price>132.58</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -10935,7 +10935,7 @@
     <sku>54CD16</sku>
     <name>CUPSYSTEM dysza gazowa #16 (dysza gazowa + 2x sitko)</name>
     <ean>5900391243183</ean>
-    <quantity>119</quantity>
+    <quantity>112</quantity>
     <price>132.58</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -11025,7 +11025,7 @@
     <sku>SP010-90-005</sku>
     <name>Płyn czyszczący do stołów spawalniczych 500ml</name>
     <ean>5900391102039</ean>
-    <quantity>17</quantity>
+    <quantity>15</quantity>
     <price>23.99</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -11035,7 +11035,7 @@
     <sku>SP010-90-006</sku>
     <name>Płyn czyszczący do stołów spawalniczych 5l</name>
     <ean>5900391102046</ean>
-    <quantity>7</quantity>
+    <quantity>0</quantity>
     <price>108.82</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -11045,7 +11045,7 @@
     <sku>SP010-90-007</sku>
     <name>Płyn konserwujący do stołów spawalniczych 500ml</name>
     <ean>5900391102053</ean>
-    <quantity>20</quantity>
+    <quantity>18</quantity>
     <price>23.99</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -11135,7 +11135,7 @@
     <sku>080-10-930XT</sku>
     <name>Przyłbica SPARTUS Pro 930XT (filtr true color)</name>
     <ean>5900391001035</ean>
-    <quantity>23</quantity>
+    <quantity>21</quantity>
     <price>634.46</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -12195,7 +12195,7 @@
     <sku>NW9-26D19-24-KPL</sku>
     <name>CUPSystem - zestaw 9/20 dysza kielich #12 [na elektrodę 2.4]</name>
     <ean>5900391243923</ean>
-    <quantity>193</quantity>
+    <quantity>185</quantity>
     <price>88.01</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -12205,7 +12205,7 @@
     <sku>NW9-26D23-24-KPL</sku>
     <name>CUPSystem - zestaw 9/20 dysza kielich #14 [na elektrodę 2.4]</name>
     <ean>5900391243947</ean>
-    <quantity>139</quantity>
+    <quantity>137</quantity>
     <price>88.01</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -12215,7 +12215,7 @@
     <sku>NW9-29D26-24-KPL</sku>
     <name>CUPSystem - zestaw 9/20 dysza kielich #16 [na elektrodę 2.4]</name>
     <ean>5900391243961</ean>
-    <quantity>190</quantity>
+    <quantity>187</quantity>
     <price>88.01</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -12235,7 +12235,7 @@
     <sku>NW17-26D19-24-KPL</sku>
     <name>CUPSystem - zestaw 17/18/26 dysza kielich #12 [na elektrodę 2.4]</name>
     <ean>5900391244005</ean>
-    <quantity>173</quantity>
+    <quantity>171</quantity>
     <price>66.04</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -12245,7 +12245,7 @@
     <sku>NW17-26D23-24-KPL</sku>
     <name>CUPSystem - zestaw 17/18/26 dysza kielich #14 [na elektrodę 2.4]</name>
     <ean>5900391244029</ean>
-    <quantity>195</quantity>
+    <quantity>191</quantity>
     <price>66.04</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -12705,7 +12705,7 @@
     <sku>NW26DS23-16</sku>
     <name>Sitko - CUPSYSTEM #14 [na elektrodę 1.6mm]</name>
     <ean>5900391001714</ean>
-    <quantity>52</quantity>
+    <quantity>42</quantity>
     <price>11.79</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -12715,7 +12715,7 @@
     <sku>NW26DS23-24</sku>
     <name>Sitko - CUPSYSTEM #14 [na elektrodę 2.4mm]</name>
     <ean>5900391001721</ean>
-    <quantity>99</quantity>
+    <quantity>79</quantity>
     <price>11.79</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -12725,7 +12725,7 @@
     <sku>NW29DS26-16</sku>
     <name>Sitko - CUPSYSTEM #16 [na elektrodę 1.6mm]</name>
     <ean>5900391001738</ean>
-    <quantity>128</quantity>
+    <quantity>118</quantity>
     <price>17.42</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -12735,7 +12735,7 @@
     <sku>NW29DS26-24</sku>
     <name>Sitko - CUPSYSTEM #16 [na elektrodę 2.4mm]</name>
     <ean>5900391001745</ean>
-    <quantity>109</quantity>
+    <quantity>89</quantity>
     <price>17.42</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -13065,7 +13065,7 @@
     <sku>SP28N-24-12-PE</sku>
     <name>Stół spawalniczy SPARTUS MAXIMUS 3D 2400x1200x200mm |D28| na podnośniku elektrohydraulicznym</name>
     <ean>5900391008485</ean>
-    <quantity>10</quantity>
+    <quantity>8</quantity>
     <price>89239.70</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -15045,7 +15045,7 @@
     <sku>SP-TR-91</sku>
     <name>Wózek do urządzeń spawalniczych (ProTIG 2000 / 3000)</name>
     <ean></ean>
-    <quantity>69</quantity>
+    <quantity>68</quantity>
     <price>2111.18</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -15525,7 +15525,7 @@
     <sku>T-316LSI-16-500</sku>
     <name>Pręt spawalniczy ER316LSi 1.6mm 5kg</name>
     <ean>5900391251096</ean>
-    <quantity>268</quantity>
+    <quantity>262</quantity>
     <price>273.24</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -15535,7 +15535,7 @@
     <sku>T-316LSI-20-500</sku>
     <name>Pręt spawalniczy ER316LSi 2.0mm 5kg</name>
     <ean>5900391251102</ean>
-    <quantity>350</quantity>
+    <quantity>343</quantity>
     <price>273.24</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -15555,7 +15555,7 @@
     <sku>T-316LSI-32-500</sku>
     <name>Pręt spawalniczy ER316LSi 3.2mm 5kg</name>
     <ean>5900391251126</ean>
-    <quantity>114</quantity>
+    <quantity>113</quantity>
     <price>273.24</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -15655,7 +15655,7 @@
     <sku>NW17-54CS15B-24-KPL</sku>
     <name>CUPSYSTEM Black - zestaw 17/18/26 dysza kielich #15 [na elektrodę 2.4]</name>
     <ean>5900391252253</ean>
-    <quantity>12</quantity>
+    <quantity>9</quantity>
     <price>200.26</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -15865,7 +15865,7 @@
     <sku>NW53CS13B</sku>
     <name>Sitko - CUPSYSTEM Black #13</name>
     <ean>5900391252291</ean>
-    <quantity>30</quantity>
+    <quantity>10</quantity>
     <price>56.81</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -15875,7 +15875,7 @@
     <sku>NW53CS15B</sku>
     <name>Sitko - CUPSYSTEM Black #15</name>
     <ean>5900391252307</ean>
-    <quantity>30</quantity>
+    <quantity>10</quantity>
     <price>56.81</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -15885,7 +15885,7 @@
     <sku>NW53CS17B</sku>
     <name>Sitko - CUPSYSTEM Black #17</name>
     <ean>5900391252314</ean>
-    <quantity>27</quantity>
+    <quantity>7</quantity>
     <price>56.81</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -15895,7 +15895,7 @@
     <sku>SP050-90-005</sku>
     <name>Płyn chłodniczy do spawarek laserowych SPARTUS LaserFrost 5l</name>
     <ean>5900391252345</ean>
-    <quantity>172</quantity>
+    <quantity>169</quantity>
     <price>246.06</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -16055,7 +16055,7 @@
     <sku>M-ER70S-6-08-B300</sku>
     <name>Drut spawalniczy ER70S-6 [SG2] D300 15kg 0.8mm</name>
     <ean>5900391251836</ean>
-    <quantity>156</quantity>
+    <quantity>90</quantity>
     <price>250.85</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -16215,7 +16215,7 @@
     <sku>SP130-20-005</sku>
     <name>Płyn chłodniczy SPARTUS MaxCoolant 5l</name>
     <ean>5900391253533</ean>
-    <quantity>259</quantity>
+    <quantity>244</quantity>
     <price>151.25</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -16525,7 +16525,7 @@
     <sku>T-316LSI-12-500</sku>
     <name>Pręt spawalniczy ER316LSi 1.2mm 5kg</name>
     <ean>5900391254844</ean>
-    <quantity>194</quantity>
+    <quantity>193</quantity>
     <price>342.66</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -16715,7 +16715,7 @@
     <sku>EASYTIG200XPACDC-PAK-17-4</sku>
     <name>EasyTIG 200XP AC/DC w pakiecie z uchwytem mini SPE 17 - 4m</name>
     <ean>5900391256473</ean>
-    <quantity>1</quantity>
+    <quantity>0</quantity>
     <price>3484.81</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -16725,7 +16725,7 @@
     <sku>EASYTIG200XPACDC-PAK-17-8</sku>
     <name>EasyTIG 200XP AC/DC w pakiecie z uchwytem mini SPE 17 - 8m</name>
     <ean>5900391256480</ean>
-    <quantity>1</quantity>
+    <quantity>0</quantity>
     <price>3625.95</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -16735,7 +16735,7 @@
     <sku>EASYTIG200XPACDC</sku>
     <name>EasyTIG 200XP AC/DC</name>
     <ean>5900391256442</ean>
-    <quantity>1</quantity>
+    <quantity>0</quantity>
     <price>3188.41</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -16755,7 +16755,7 @@
     <sku>EASYTIG200XPACDC-PAK-17-10K-8</sku>
     <name>EasyTIG 200XP AC/DC w pakiecie z uchwytem mini SPE 17 H10k - 8m</name>
     <ean>5900391256466</ean>
-    <quantity>1</quantity>
+    <quantity>0</quantity>
     <price>3724.75</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -18205,7 +18205,7 @@
     <sku>SP28N-24-12-650</sku>
     <name>Stół spawalniczy SPARTUS MAXIMUS 3D 2400x1200x200mm | D28 | 6 nóg ze stopami L=650mm</name>
     <ean>5900391008331</ean>
-    <quantity>10</quantity>
+    <quantity>8</quantity>
     <price>23504.93</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -20195,7 +20195,7 @@
     <sku>SP130-05-001</sku>
     <name>Ceramiczny antyodpryskowy spray spawalniczy SPARTUS CeramX 400ml</name>
     <ean>5900391256190</ean>
-    <quantity>493</quantity>
+    <quantity>461</quantity>
     <price>58.58</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -20455,7 +20455,7 @@
     <sku>XPROMIG150-15-300</sku>
     <name>Uchwyt ręczny MIG 150 3m seria SPARTUS XPro</name>
     <ean>5900391009802</ean>
-    <quantity>447</quantity>
+    <quantity>446</quantity>
     <price>297.31</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -20465,7 +20465,7 @@
     <sku>XPROMIG150-15-400</sku>
     <name>Uchwyt ręczny MIG 150 4m seria SPARTUS XPro</name>
     <ean>5900391009819</ean>
-    <quantity>213</quantity>
+    <quantity>211</quantity>
     <price>328.09</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -20515,7 +20515,7 @@
     <sku>XPROMIG250-15-300</sku>
     <name>Uchwyt ręczny MIG 250 3m seria SPARTUS XPro</name>
     <ean>5900391009864</ean>
-    <quantity>290</quantity>
+    <quantity>289</quantity>
     <price>369.12</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -20555,7 +20555,7 @@
     <sku>XPROMIG360-15-400</sku>
     <name>Uchwyt ręczny MIG 360 4m seria SPARTUS XPro</name>
     <ean>5900391009901</ean>
-    <quantity>325</quantity>
+    <quantity>324</quantity>
     <price>553.79</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -20655,7 +20655,7 @@
     <sku>XPROMIG350-PAK-36-3</sku>
     <name>XPro MIG 350 pakiet</name>
     <ean>5900391006436</ean>
-    <quantity>15</quantity>
+    <quantity>14</quantity>
     <price>7620.28</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -20865,7 +20865,7 @@
     <sku>XPROMIG350-PAK-36-3-26-4</sku>
     <name>XPro MIG 350 pakiet MIG TIG MMA</name>
     <ean>5900391010532</ean>
-    <quantity>15</quantity>
+    <quantity>14</quantity>
     <price>8326.00</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -21775,7 +21775,7 @@
     <sku>SP28C-24-12-650</sku>
     <name>Stół spawalniczy SPARTUS FERROS 3D 2400x1200x200mm | D28 | 6 nóg ze stopami L=650mm</name>
     <ean></ean>
-    <quantity>10</quantity>
+    <quantity>8</quantity>
     <price>15036.38</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -21785,7 +21785,7 @@
     <sku>SP28C-30-15-650</sku>
     <name>Stół spawalniczy SPARTUS FERROS 3D 3000x1500x200mm | D28 | 6 nogi ze stopami L=650mm</name>
     <ean></ean>
-    <quantity>10</quantity>
+    <quantity>8</quantity>
     <price>21246.65</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
