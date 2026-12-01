@@ -315,7 +315,7 @@
     <sku>50020</sku>
     <name>Tester przepływu gazu</name>
     <ean>5900391208502</ean>
-    <quantity>1024</quantity>
+    <quantity>974</quantity>
     <price>25.84</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -745,7 +745,7 @@
     <sku>082-108-068</sku>
     <name>Osłona z poliwęglanu 108 × 68 mm przeznaczona do przyłbicy SPARTUS® Pro 301X (wewnętrzna)</name>
     <ean>5900391235225</ean>
-    <quantity>816</quantity>
+    <quantity>716</quantity>
     <price>3.24</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -1535,7 +1535,7 @@
     <sku>SP20CE24</sku>
     <name>Elektroda wolframowa (WCe20 szara) 2.4 × 175 mm</name>
     <ean>5900391200032</ean>
-    <quantity>180</quantity>
+    <quantity>120</quantity>
     <price>45.48</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -1545,7 +1545,7 @@
     <sku>SP20CE24</sku>
     <name>Elektroda wolframowa (WCe20 szara) 2.4 × 175 mm</name>
     <ean>5900391200032</ean>
-    <quantity>180</quantity>
+    <quantity>120</quantity>
     <price>45.48</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -1555,7 +1555,7 @@
     <sku>SP20CE24</sku>
     <name>Elektroda wolframowa (WCe20 szara) 2.4 × 175 mm</name>
     <ean>5900391200032</ean>
-    <quantity>180</quantity>
+    <quantity>120</quantity>
     <price>45.48</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -1715,7 +1715,7 @@
     <sku>SP15RE10</sku>
     <name>Elektroda wolframowa (WLa15 złota) 1.0 × 175 mm</name>
     <ean>5900391200094</ean>
-    <quantity>90</quantity>
+    <quantity>40</quantity>
     <price>11.94</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -1725,7 +1725,7 @@
     <sku>SP15RE10</sku>
     <name>Elektroda wolframowa (WLa15 złota) 1.0 × 175 mm</name>
     <ean>5900391200094</ean>
-    <quantity>90</quantity>
+    <quantity>40</quantity>
     <price>11.94</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -1735,7 +1735,7 @@
     <sku>SP15RE10</sku>
     <name>Elektroda wolframowa (WLa15 złota) 1.0 × 175 mm</name>
     <ean>5900391200094</ean>
-    <quantity>90</quantity>
+    <quantity>40</quantity>
     <price>11.94</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -2795,7 +2795,7 @@
     <sku>SP130-01-003</sku>
     <name>Płyn antyodpryskowy 20l</name>
     <ean>5900391226025</ean>
-    <quantity>10</quantity>
+    <quantity>8</quantity>
     <price>289.40</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -3235,7 +3235,7 @@
     <sku>SP125-00-220</sku>
     <name>Termokredka SPARTUS® 220 °C [ 428 °F ]</name>
     <ean>5900391225608</ean>
-    <quantity>20</quantity>
+    <quantity>15</quantity>
     <price>105.67</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -3565,7 +3565,7 @@
     <sku>SP-200A</sku>
     <name>Uchwyt elektrodowy SPARTUS® 200A</name>
     <ean>5900391204221</ean>
-    <quantity>50</quantity>
+    <quantity>47</quantity>
     <price>105.40</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -4095,7 +4095,7 @@
     <sku>NW18CGG</sku>
     <name>Izolator teflonowy [do palnika 17/18/26] - krótka soczewka</name>
     <ean>5900391221501</ean>
-    <quantity>56</quantity>
+    <quantity>43</quantity>
     <price>25.12</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -4385,7 +4385,7 @@
     <sku>SPE15-11-300</sku>
     <name>Uchwyt ręczny MIG 150 3m seria SPARTUS Easy</name>
     <ean>5900391200537</ean>
-    <quantity>56</quantity>
+    <quantity>54</quantity>
     <price>163.94</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -6645,7 +6645,7 @@
     <sku>EASYMIG200-PAK-15-3</sku>
     <name>EasyMIG 200 pakiet</name>
     <ean>5900391242377</ean>
-    <quantity>9</quantity>
+    <quantity>0</quantity>
     <price>1433.32</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -7175,7 +7175,7 @@
     <sku>082-125-106</sku>
     <name>Osłona z poliwęglanu 125 × 106 mm</name>
     <ean>5900391235270</ean>
-    <quantity>355</quantity>
+    <quantity>275</quantity>
     <price>4.47</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -7845,7 +7845,7 @@
     <sku>SP010-50-001</sku>
     <name>Stoper 150x50x25</name>
     <ean>5900391232149</ean>
-    <quantity>140</quantity>
+    <quantity>137</quantity>
     <price>114.14</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -7855,7 +7855,7 @@
     <sku>SP010-50-001</sku>
     <name>Stoper 150x50x25</name>
     <ean>5900391232149</ean>
-    <quantity>140</quantity>
+    <quantity>137</quantity>
     <price>114.14</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -7865,7 +7865,7 @@
     <sku>SP010-50-001</sku>
     <name>Stoper 150x50x25</name>
     <ean>5900391232149</ean>
-    <quantity>140</quantity>
+    <quantity>137</quantity>
     <price>114.14</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -7875,7 +7875,7 @@
     <sku>SP010-50-001</sku>
     <name>Stoper 150x50x25</name>
     <ean>5900391232149</ean>
-    <quantity>140</quantity>
+    <quantity>137</quantity>
     <price>114.14</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -8715,7 +8715,7 @@
     <sku>SP010-90-001</sku>
     <name>Kamień do czyszczenia 200x50x25mm</name>
     <ean>5900391242964</ean>
-    <quantity>16</quantity>
+    <quantity>15</quantity>
     <price>71.18</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -9105,7 +9105,7 @@
     <sku>080-10-330XT</sku>
     <name>Przyłbica SPARTUS® Pro 330XT z filtrem true color</name>
     <ean>5900391242131</ean>
-    <quantity>31</quantity>
+    <quantity>7</quantity>
     <price>546.93</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -11025,7 +11025,7 @@
     <sku>SP010-90-005</sku>
     <name>Płyn czyszczący do stołów spawalniczych 500ml</name>
     <ean>5900391102039</ean>
-    <quantity>15</quantity>
+    <quantity>5</quantity>
     <price>23.99</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -11055,7 +11055,7 @@
     <sku>SP010-90-008</sku>
     <name>Płyn konserwujący do stołów spawalniczych 5l</name>
     <ean>5900391102060</ean>
-    <quantity>8</quantity>
+    <quantity>6</quantity>
     <price>108.82</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -11075,7 +11075,7 @@
     <sku>080-10-130XT</sku>
     <name>Przyłbica SPARTUS® Easy 130XT (filtr true color)</name>
     <ean>5900391001004</ean>
-    <quantity>77</quantity>
+    <quantity>76</quantity>
     <price>366.71</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -11665,7 +11665,7 @@
     <sku>NW17-47D30-24-KPL</sku>
     <name>QUARTZSYSTEM - duża soczewka dysza L 17/18/26 [na elektrodę 2.4mm]</name>
     <ean>5900391243473</ean>
-    <quantity>92</quantity>
+    <quantity>91</quantity>
     <price>105.85</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -13125,7 +13125,7 @@
     <sku>SP070-00-090</sku>
     <name>Maska ochronna pełnotwarzowa SPARTUS® 90</name>
     <ean>5900391244395</ean>
-    <quantity>155</quantity>
+    <quantity>152</quantity>
     <price>326.22</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -13255,7 +13255,7 @@
     <sku>SP070-30-060</sku>
     <name>Filtr przeciwpyłowy P3R SPARTUS® 60</name>
     <ean>5900391244425</ean>
-    <quantity>4048</quantity>
+    <quantity>4046</quantity>
     <price>23.53</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -13265,7 +13265,7 @@
     <sku>SP070-30-060</sku>
     <name>Filtr przeciwpyłowy P3R SPARTUS® 60</name>
     <ean>5900391244425</ean>
-    <quantity>4048</quantity>
+    <quantity>4046</quantity>
     <price>23.53</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -13275,7 +13275,7 @@
     <sku>SP070-30-060</sku>
     <name>Filtr przeciwpyłowy P3R SPARTUS® 60</name>
     <ean>5900391244425</ean>
-    <quantity>4048</quantity>
+    <quantity>4046</quantity>
     <price>23.53</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -13755,7 +13755,7 @@
     <sku>SP125-00-593</sku>
     <name>Termokredka SPARTUS® 593 °C [ 1099 °F ]</name>
     <ean>5900391225806</ean>
-    <quantity>20</quantity>
+    <quantity>10</quantity>
     <price>105.67</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -13855,7 +13855,7 @@
     <sku>SPBOX3-P125M-105-L</sku>
     <name>CUT BOX pasujący do uchwytu SP125MY (duży) [dusza 105A]</name>
     <ean>5900391247655</ean>
-    <quantity>10</quantity>
+    <quantity>0</quantity>
     <price>9793.87</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -13875,7 +13875,7 @@
     <sku>SPBOX3-P125H-105-L</sku>
     <name>CUT BOX pasujący do uchwytu SP125HY (duży) [dysza 105A]</name>
     <ean>5900391247631</ean>
-    <quantity>10</quantity>
+    <quantity>0</quantity>
     <price>9822.43</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -14265,7 +14265,7 @@
     <sku>NW900-00-420</sku>
     <name>Adapter szpuli drutu dwuczęściowy</name>
     <ean></ean>
-    <quantity>772</quantity>
+    <quantity>757</quantity>
     <price>20.89</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -14395,7 +14395,7 @@
     <sku>SPBOX3-P125H-125-M</sku>
     <name>CUT BOX pasujący do uchwytu SP125HY (średni) [dysza 125A]</name>
     <ean>5900391248171</ean>
-    <quantity>10</quantity>
+    <quantity>0</quantity>
     <price>4911.22</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -14425,7 +14425,7 @@
     <sku>SPBOX3-P125M-125-M</sku>
     <name>CUT BOX pasujący do uchwytu SP125MY (średni) [dysza 125A]</name>
     <ean>5900391248195</ean>
-    <quantity>10</quantity>
+    <quantity>0</quantity>
     <price>4896.92</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -14565,7 +14565,7 @@
     <sku>SP-TR-130</sku>
     <name>Wózek spawalniczy z 3 półkami (składany)</name>
     <ean>5900391250006</ean>
-    <quantity>148</quantity>
+    <quantity>141</quantity>
     <price>365.91</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -15045,7 +15045,7 @@
     <sku>SP-TR-91</sku>
     <name>Wózek do urządzeń spawalniczych (ProTIG 2000 / 3000)</name>
     <ean></ean>
-    <quantity>68</quantity>
+    <quantity>67</quantity>
     <price>2111.18</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -15135,7 +15135,7 @@
     <sku>EASYCUT100CNC-PAK-100H-6</sku>
     <name>EasyCUT 100CNC pakiet</name>
     <ean>5900391246917</ean>
-    <quantity>111</quantity>
+    <quantity>110</quantity>
     <price>6208.86</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -15155,7 +15155,7 @@
     <sku>EASYCUT100CNC-PAK-100M-6</sku>
     <name>EasyCUT 100CNC pakiet z uchwytem SP100M 6m</name>
     <ean>5900391254929</ean>
-    <quantity>111</quantity>
+    <quantity>110</quantity>
     <price>6773.43</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -15355,7 +15355,7 @@
     <sku>M-316LSI-10-B300</sku>
     <name>Drut spawalniczy ER316LSi D300 15kg 1.0mm</name>
     <ean>5900391250921</ean>
-    <quantity>53</quantity>
+    <quantity>48</quantity>
     <price>854.41</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -15525,7 +15525,7 @@
     <sku>T-316LSI-16-500</sku>
     <name>Pręt spawalniczy ER316LSi 1.6mm 5kg</name>
     <ean>5900391251096</ean>
-    <quantity>262</quantity>
+    <quantity>259</quantity>
     <price>273.24</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -16215,7 +16215,7 @@
     <sku>SP130-20-005</sku>
     <name>Płyn chłodniczy SPARTUS MaxCoolant 5l</name>
     <ean>5900391253533</ean>
-    <quantity>241</quantity>
+    <quantity>231</quantity>
     <price>151.25</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -17395,7 +17395,7 @@
     <sku>SP016-23-200R</sku>
     <name>[OUTLET] Kątownik 200x140x50 (prawy) system D16</name>
     <ean>5900391006665</ean>
-    <quantity>8</quantity>
+    <quantity>7</quantity>
     <price>787.69</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -17405,7 +17405,7 @@
     <sku>SP016-23-200L</sku>
     <name>[OUTLET] Kątownik 200x140x50 (lewy) system D16</name>
     <ean>5900391006658</ean>
-    <quantity>10</quantity>
+    <quantity>9</quantity>
     <price>787.69</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -17415,7 +17415,7 @@
     <sku>SP016-23-400L</sku>
     <name>[OUTLET] Kątownik 400x190x50 (lewy) system D16</name>
     <ean>5900391006672</ean>
-    <quantity>7</quantity>
+    <quantity>6</quantity>
     <price>970.62</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -17425,7 +17425,7 @@
     <sku>SP016-23-400R</sku>
     <name>[OUTLET] Kątownik 400x190x50 (prawy) system D16</name>
     <ean>5900391006689</ean>
-    <quantity>9</quantity>
+    <quantity>8</quantity>
     <price>970.62</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -17435,7 +17435,7 @@
     <sku>SP016-23-600L</sku>
     <name>[OUTLET] Kątownik 600x190x50 (lewy) system D16</name>
     <ean>5900391006696</ean>
-    <quantity>3</quantity>
+    <quantity>2</quantity>
     <price>1282.02</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -17445,7 +17445,7 @@
     <sku>SP016-23-600R</sku>
     <name>[OUTLET] Kątownik 600x190x50 (prawy) system D16</name>
     <ean>5900391006702</ean>
-    <quantity>7</quantity>
+    <quantity>6</quantity>
     <price>1282.02</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -17525,7 +17525,7 @@
     <sku>SP016-30-090</sku>
     <name>[OUTLET] Kątownik 90x30x40 otwór/slot system D16</name>
     <ean>5900391006788</ean>
-    <quantity>108</quantity>
+    <quantity>104</quantity>
     <price>108.13</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -17675,7 +17675,7 @@
     <sku>SP016-50-300</sku>
     <name>[OUTLET] Stoper 300x50x12 system D16</name>
     <ean>5900391006894</ean>
-    <quantity>11</quantity>
+    <quantity>7</quantity>
     <price>186.92</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -17695,7 +17695,7 @@
     <sku>SP016-60-001</sku>
     <name>[OUTLET] Trzpień mocujący szybkiego montażu fi 16x24mm</name>
     <ean>5900391006955</ean>
-    <quantity>491</quantity>
+    <quantity>451</quantity>
     <price>96.69</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -18025,7 +18025,7 @@
     <sku>SP016-90-004</sku>
     <name>Szczotka system D16</name>
     <ean>5900391007372</ean>
-    <quantity>91</quantity>
+    <quantity>90</quantity>
     <price>76.28</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -18125,7 +18125,7 @@
     <sku>SP16N-24-12-730M</sku>
     <name>Stół spawalniczy SPARTUS MAXIMUS 3D 2400x1200x100mm | system D16 | 6 nóg z kółkami L=730mm</name>
     <ean>5900391007990</ean>
-    <quantity>8</quantity>
+    <quantity>7</quantity>
     <price>24634.07</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -18175,7 +18175,7 @@
     <sku>SP28N-15-10-650</sku>
     <name>Stół spawalniczy SPARTUS MAXIMUS 3D 1500x1000x200mm | D28 | 4 nogi ze stopami L=650mm</name>
     <ean>5900391008317</ean>
-    <quantity>2</quantity>
+    <quantity>0</quantity>
     <price>15036.38</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -18185,7 +18185,7 @@
     <sku>SP28N-15-10-650</sku>
     <name>Stół spawalniczy SPARTUS MAXIMUS 3D 1500x1000x200mm | D28 | 4 nogi ze stopami L=650mm</name>
     <ean>5900391008317</ean>
-    <quantity>2</quantity>
+    <quantity>0</quantity>
     <price>15036.38</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -20485,7 +20485,7 @@
     <sku>XPROMIG240-15-300</sku>
     <name>Uchwyt ręczny MIG 240 3m seria SPARTUS XPro</name>
     <ean>5900391009833</ean>
-    <quantity>418</quantity>
+    <quantity>419</quantity>
     <price>369.12</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -20545,7 +20545,7 @@
     <sku>XPROMIG360-15-300</sku>
     <name>Uchwyt ręczny MIG 360 3m seria SPARTUS XPro</name>
     <ean>5900391009895</ean>
-    <quantity>258</quantity>
+    <quantity>253</quantity>
     <price>492.23</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -20595,7 +20595,7 @@
     <sku>XPROMIG501-15-500</sku>
     <name>Uchwyt ręczny MIG 501 5m seria SPARTUS XPro</name>
     <ean>5900391009949</ean>
-    <quantity>430</quantity>
+    <quantity>428</quantity>
     <price>779.48</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -20725,7 +20725,7 @@
     <sku>XPROARC200P-PAK</sku>
     <name>XPro ARC 200P pakiet</name>
     <ean>5900391006535</ean>
-    <quantity>18</quantity>
+    <quantity>9</quantity>
     <price>1219.62</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -20755,7 +20755,7 @@
     <sku>XPROCUT70CNC-PAK-80H-6</sku>
     <name>XPro CUT 70CNC pakiet</name>
     <ean>5900391006511</ean>
-    <quantity>5</quantity>
+    <quantity>4</quantity>
     <price>5644.29</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -20765,7 +20765,7 @@
     <sku>XPROCUT70CNC-PAK-80M-6</sku>
     <name>XPro CUT 70CNC pakiet z uchwytem SP80M 6m</name>
     <ean>5900391010211</ean>
-    <quantity>5</quantity>
+    <quantity>4</quantity>
     <price>6067.72</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -20775,7 +20775,7 @@
     <sku>XPROCUT110CNC-PAK-100M-6</sku>
     <name>XPro CUT 110CNC pakiet z uchwytem SP100M 6m</name>
     <ean>5900391010228</ean>
-    <quantity>20</quantity>
+    <quantity>17</quantity>
     <price>7620.28</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -20785,7 +20785,7 @@
     <sku>XPROCUT110CNC-PAK-100H-6</sku>
     <name>XPro CUT 110CNC pakiet</name>
     <ean>5900391006528</ean>
-    <quantity>20</quantity>
+    <quantity>17</quantity>
     <price>7055.71</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -21935,7 +21935,7 @@
     <sku>SP028-70-045N</sku>
     <name>Zacisk mocujący 180° z uchwytem 300 x 300mm azotowany</name>
     <ean></ean>
-    <quantity>284</quantity>
+    <quantity>274</quantity>
     <price>347.98</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -21975,7 +21975,7 @@
     <sku>SP16N-24-12-750</sku>
     <name>Stół spawalniczy SPARTUS MAXIMUS 3D 2400x1200x100mm | system D16 | 6 nóg ze stopami L=750mm</name>
     <ean></ean>
-    <quantity>8</quantity>
+    <quantity>7</quantity>
     <price>23504.93</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -22155,7 +22155,7 @@
     <sku>SP16N-24-12-PE</sku>
     <name>Stół spawalniczy SPARTUS MAXIMUS 3D 2400x1200x200mm | D16 | na podnośniku elektrohydraulicznym</name>
     <ean></ean>
-    <quantity>8</quantity>
+    <quantity>7</quantity>
     <price>89239.70</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
