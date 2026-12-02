@@ -280,7 +280,7 @@
     <sku>KD10453</sku>
     <category_name>Dom i Ogród/Narzędzia/Szczypce, nożyce, obcęgi</category_name>
     <manufacturer_name>KRAFT&amp;DELE</manufacturer_name>
-    <price>178.60</price>
+    <price>188.10</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
     <weight>2</weight>
@@ -931,7 +931,7 @@
   <product>
     <product_id>67635538</product_id>
     <name>Kompresor Olejowy Kraft&amp;Dele KD1405 8 bar 360 L/min 3 tłoki 4KM/3KW</name>
-    <quantity>150</quantity>
+    <quantity>100</quantity>
     <ean>5901638115492</ean>
     <sku>KD1405</sku>
     <category_name></category_name>
@@ -1299,7 +1299,7 @@
   <product>
     <product_id>67635579</product_id>
     <name>ZESTAW OTWORNIC OTWORNICE WOLFRAMOWE 22-73MM 9 ELEMENTÓW KD10285</name>
-    <quantity>0</quantity>
+    <quantity>1</quantity>
     <ean>5901638119599</ean>
     <sku>KD10285</sku>
     <category_name></category_name>
@@ -1699,7 +1699,7 @@
   <product>
     <product_id>67635613</product_id>
     <name>Klucz Udarowy 2400 RPM 3000 bpm 18V X-SERIES 150Nm Kraft&amp;Dele</name>
-    <quantity>200</quantity>
+    <quantity>150</quantity>
     <ean>5901638118387</ean>
     <sku>KD1765</sku>
     <category_name></category_name>
@@ -3235,7 +3235,7 @@
   <product>
     <product_id>67635755</product_id>
     <name>DIAMENTOWA TARCZA SEGMENTOWA GRANIT CERAMIKA 125mm KD928</name>
-    <quantity>0</quantity>
+    <quantity>2</quantity>
     <ean>5903957004976</ean>
     <sku>KD928</sku>
     <category_name>Dom i Ogród/Narzędzia/Osprzęt do elektronarzędzi/Tarcze</category_name>
@@ -5267,7 +5267,7 @@
   <product>
     <product_id>67635943</product_id>
     <name>Spawarka inwertorowa Kraft&amp;Dele 40-250A 230V 11,5 kVA 4w1 MIG/MAG MMA TIG</name>
-    <quantity>100</quantity>
+    <quantity>40</quantity>
     <ean>5903957010908</ean>
     <sku>KD1884</sku>
     <category_name>Dom i Ogród/Narzędzia/Spawarki/Spawarki inwertorowe</category_name>
@@ -6243,7 +6243,7 @@
   <product>
     <product_id>67636022</product_id>
     <name>KLUCZE PŁASKO-OCZKOWE 6-24MM ZESTAW 16 ELEMENTÓW KD10932</name>
-    <quantity>19</quantity>
+    <quantity>18</quantity>
     <ean>5903175333322</ean>
     <sku>KD10932</sku>
     <category_name>Motoryzacja/Narzędzia i sprzęt warsztatowy/Narzędzia ręczne/Klucze</category_name>
@@ -6307,7 +6307,7 @@
   <product>
     <product_id>67636026</product_id>
     <name>KLUCZE UDAROWE NASADOWE DŁUGIE 3/4 CALA SZEŚCIOKĄTNE KD10216</name>
-    <quantity>100</quantity>
+    <quantity>40</quantity>
     <ean>5901638117915</ean>
     <sku>KD10216</sku>
     <category_name></category_name>
@@ -7091,7 +7091,7 @@
   <product>
     <product_id>67636093</product_id>
     <name>Zestaw Narzędzi Sieciowych Kraft&amp;Dele</name>
-    <quantity>300</quantity>
+    <quantity>250</quantity>
     <ean>5903957010571</ean>
     <sku>KD10882</sku>
     <category_name></category_name>
@@ -7443,7 +7443,7 @@
   <product>
     <product_id>67636124</product_id>
     <name>Wkrętarka Wiertarka Akumulatorowa Kraft&amp;Dele Li-ion 18V X-SERIES</name>
-    <quantity>100</quantity>
+    <quantity>40</quantity>
     <ean>5901638118240</ean>
     <sku>KD1751</sku>
     <category_name></category_name>
@@ -7811,7 +7811,7 @@
   <product>
     <product_id>67636157</product_id>
     <name>Profesjonalny Aerograf Lakierniczy do Malowania Pistolet 0,2mm / 0,3mm</name>
-    <quantity>200</quantity>
+    <quantity>150</quantity>
     <ean>5903957009421</ean>
     <sku>KD2096</sku>
     <category_name></category_name>
@@ -10835,7 +10835,7 @@
   <product>
     <product_id>67636418</product_id>
     <name>Zestaw Dłut Stolarskich 4 szt. 6, 12, 18, 24mm Kraft&amp;Dele</name>
-    <quantity>40</quantity>
+    <quantity>20</quantity>
     <ean>5903957007977</ean>
     <sku>KD11770</sku>
     <category_name>Dom i Ogród/Narzędzia/Młotki, przecinaki i dłuta</category_name>
@@ -11555,7 +11555,7 @@
   <product>
     <product_id>67636501</product_id>
     <name>Szlifierka Oscylacyjna do Gipsu Drewna Metalu Kraft&amp;Dele 450W 230V</name>
-    <quantity>18</quantity>
+    <quantity>16</quantity>
     <ean>5903175330246</ean>
     <sku>KD1676</sku>
     <category_name></category_name>
@@ -11971,7 +11971,7 @@
   <product>
     <product_id>67636551</product_id>
     <name>LATARKA AKUMULATOROWA LED 18V X-SERIES KD1755</name>
-    <quantity>100</quantity>
+    <quantity>40</quantity>
     <ean>5901638118288</ean>
     <sku>KD1755</sku>
     <category_name></category_name>
@@ -12611,7 +12611,7 @@
   <product>
     <product_id>67636617</product_id>
     <name>WĄŻ DO WODY SSAWNY SSĄCY 4" 50M ZBROJONY KD799</name>
-    <quantity>1</quantity>
+    <quantity>0</quantity>
     <ean>5903175331892</ean>
     <sku>KD799</sku>
     <category_name>Dom i Ogród/Ogród/Nawadnianie/Węże</category_name>
@@ -12691,7 +12691,7 @@
   <product>
     <product_id>67636625</product_id>
     <name>ŁADOWARKA X-SERIES DO AKUMULATORÓW KRAFT&amp;DELE 18V 2,2A KD1761</name>
-    <quantity>200</quantity>
+    <quantity>150</quantity>
     <ean>5901638118349</ean>
     <sku>KD1761</sku>
     <category_name></category_name>
@@ -13059,7 +13059,7 @@
   <product>
     <product_id>67636657</product_id>
     <name>ŚCIERNICA WALCOWA SATYNIARKA 100X100MM P600 3000 OBR/MIN KD11817</name>
-    <quantity>20</quantity>
+    <quantity>19</quantity>
     <ean>5903957003849</ean>
     <sku>KD11817</sku>
     <category_name>Przemysł/Materiały i akcesoria/Obróbka metali/Tarcze i ściernice</category_name>
@@ -13315,7 +13315,7 @@
   <product>
     <product_id>67636681</product_id>
     <name>ZESTAW ŚCIĄGACZY ŁYŻEK DO TAPICERKI DEMONTAŻ 27 ELEMENTÓW KD1130</name>
-    <quantity>9</quantity>
+    <quantity>8</quantity>
     <ean>5901638118844</ean>
     <sku>KD1130</sku>
     <category_name></category_name>
@@ -15187,7 +15187,7 @@
   <product>
     <product_id>67636850</product_id>
     <name>ZESTAW KLUCZY NASADOWYCH 72EL GRZECHOTKA TORX</name>
-    <quantity>16</quantity>
+    <quantity>15</quantity>
     <ean>5903957000756</ean>
     <sku>KD10833</sku>
     <category_name></category_name>
@@ -17299,7 +17299,7 @@
   <product>
     <product_id>67637100</product_id>
     <name>SZCZYPCE KOMBINERKI DŁUGIE WYGIĘTE 20° KD10815</name>
-    <quantity>100</quantity>
+    <quantity>40</quantity>
     <ean>5903957001043</ean>
     <sku>KD10815</sku>
     <category_name>Dom i Ogród/Narzędzia/Szczypce, nożyce, obcęgi</category_name>
@@ -18211,7 +18211,7 @@
   <product>
     <product_id>67637186</product_id>
     <name>Spawarka inwertorowa Kraft&amp;Dele KD1868 20-330 A</name>
-    <quantity>13</quantity>
+    <quantity>12</quantity>
     <ean>5903957004471</ean>
     <sku>KD1868</sku>
     <category_name>Dom i Ogród/Narzędzia/Spawarki/Spawarki inwertorowe</category_name>
@@ -20627,7 +20627,7 @@
   <product>
     <product_id>67637523</product_id>
     <name>KRAFT&amp;DELE Łata Teleskopowa Niwelacyjna LIBELLA 5M + Pokrowiec</name>
-    <quantity>100</quantity>
+    <quantity>40</quantity>
     <ean>5903957013671</ean>
     <sku>KD1097</sku>
     <category_name></category_name>
@@ -21171,7 +21171,7 @@
   <product>
     <product_id>67637562</product_id>
     <name>Odkurzacz Kominkowy Kominka Grilla Separator Popiołu 20L KRAFT&amp;DELE</name>
-    <quantity>200</quantity>
+    <quantity>150</quantity>
     <ean>5903175330116</ean>
     <sku>KD479</sku>
     <category_name></category_name>
@@ -22659,7 +22659,7 @@
   <product>
     <product_id>67637685</product_id>
     <name>SPAWARKA INWERTOROWA INWERTEROWA 330A LCD MMA IGBT TIG LIFT MASKA PRZEWODY</name>
-    <quantity>13</quantity>
+    <quantity>11</quantity>
     <ean>5903957013176</ean>
     <sku>KD1784</sku>
     <category_name>Dom i Ogród/Narzędzia/Spawarki/Spawarki inwertorowe</category_name>
@@ -23187,7 +23187,7 @@
   <product>
     <product_id>67637736</product_id>
     <name>Zestaw do Zarabiania Końcówek Hamulcowych 10 Elementów Kraft&amp;Dele</name>
-    <quantity>1</quantity>
+    <quantity>0</quantity>
     <ean>5903957014838</ean>
     <sku>KD12528</sku>
     <category_name></category_name>
@@ -25779,7 +25779,7 @@
   <product>
     <product_id>67637956</product_id>
     <name>Uchwyt Spawalniczy TIG LIFT 3M Dysze Przewód Wtyki Kraft&amp;Dele</name>
-    <quantity>150</quantity>
+    <quantity>100</quantity>
     <ean>5903957016559</ean>
     <sku>KD3552</sku>
     <category_name></category_name>
@@ -27331,7 +27331,7 @@
   <product>
     <product_id>67638087</product_id>
     <name>Lampa Warsztatowa Sufitowa 3 Panele Składane LED 90° 80W 8500 lm Kraft&amp;Dele</name>
-    <quantity>250</quantity>
+    <quantity>200</quantity>
     <ean>5903957015958</ean>
     <sku>KD3483</sku>
     <category_name></category_name>
