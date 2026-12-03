@@ -275,7 +275,7 @@
   <product>
     <product_id>67635470</product_id>
     <name>Komplet Szczypiec Dekarskich do Gięcia Blachy 3x 180° / 90° / 45° 275mm</name>
-    <quantity>250</quantity>
+    <quantity>300</quantity>
     <ean>5903957005447</ean>
     <sku>KD10453</sku>
     <category_name>Dom i Ogród/Narzędzia/Szczypce, nożyce, obcęgi</category_name>
@@ -947,7 +947,7 @@
   <product>
     <product_id>67635539</product_id>
     <name>Kompresor Olejowy Kraft&amp;Dele KD1402 8 bar400 L/min 2 Tłoki 2.2 kW</name>
-    <quantity>100</quantity>
+    <quantity>40</quantity>
     <ean>5901638115461</ean>
     <sku>KD1402</sku>
     <category_name></category_name>
@@ -1299,7 +1299,7 @@
   <product>
     <product_id>67635579</product_id>
     <name>ZESTAW OTWORNIC OTWORNICE WOLFRAMOWE 22-73MM 9 ELEMENTÓW KD10285</name>
-    <quantity>1</quantity>
+    <quantity>0</quantity>
     <ean>5901638119599</ean>
     <sku>KD10285</sku>
     <category_name></category_name>
@@ -2307,12 +2307,12 @@
   <product>
     <product_id>67635675</product_id>
     <name>Spawarka IGBT Kraft&amp;Dele Gaz bez Gazu MIG /MMA /TIG 220A 230V 6.3VVA</name>
-    <quantity>0</quantity>
+    <quantity>300</quantity>
     <ean>5903957009810</ean>
     <sku>KD1882</sku>
     <category_name>Dom i Ogród/Narzędzia/Spawarki/Spawarki inwertorowe</category_name>
     <manufacturer_name>KRAFT&amp;DELE</manufacturer_name>
-    <price>495.25</price>
+    <price>553.60</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
     <weight>8.5</weight>
@@ -2707,7 +2707,7 @@
   <product>
     <product_id>67635711</product_id>
     <name>Tarcza do metalu 25szt. 115x1.0x22,23 mm</name>
-    <quantity>20</quantity>
+    <quantity>0</quantity>
     <ean>9418304325315</ean>
     <sku>KD1990</sku>
     <category_name></category_name>
@@ -3235,7 +3235,7 @@
   <product>
     <product_id>67635755</product_id>
     <name>DIAMENTOWA TARCZA SEGMENTOWA GRANIT CERAMIKA 125mm KD928</name>
-    <quantity>2</quantity>
+    <quantity>0</quantity>
     <ean>5903957004976</ean>
     <sku>KD928</sku>
     <category_name>Dom i Ogród/Narzędzia/Osprzęt do elektronarzędzi/Tarcze</category_name>
@@ -3267,7 +3267,7 @@
   <product>
     <product_id>67635757</product_id>
     <name>TARCZA DO CIĘCIA BETONU DIAMENTOWA 115x5x22,23 KD920</name>
-    <quantity>300</quantity>
+    <quantity>250</quantity>
     <ean>5901638112361</ean>
     <sku>KD920</sku>
     <category_name>Dom i Ogród/Narzędzia/Osprzęt do elektronarzędzi/Tarcze</category_name>
@@ -3699,7 +3699,7 @@
   <product>
     <product_id>67635796</product_id>
     <name>Pistolet lakierniczy Kraft&amp;Dele HVLP 600ml</name>
-    <quantity>100</quantity>
+    <quantity>40</quantity>
     <ean>5903957003542</ean>
     <sku>KD2090</sku>
     <category_name></category_name>
@@ -3731,7 +3731,7 @@
   <product>
     <product_id>67635799</product_id>
     <name>Rębak do drewna 7T 2200W Kraft&amp;Dele KD5207</name>
-    <quantity>20</quantity>
+    <quantity>15</quantity>
     <ean>5903957006024</ean>
     <sku>KD5207</sku>
     <category_name></category_name>
@@ -4643,7 +4643,7 @@
   <product>
     <product_id>67635887</product_id>
     <name>Pompa Zatapialna Wody Czystej Brudnej 1850 W 21000 l/h Kraft&amp;Dele</name>
-    <quantity>3</quantity>
+    <quantity>1</quantity>
     <ean>5903175331816</ean>
     <sku>KD741</sku>
     <category_name></category_name>
@@ -4787,7 +4787,7 @@
   <product>
     <product_id>67635902</product_id>
     <name>Szafa Skrzynka Narzędziowa Kółka Zamek 6 szuflad 263 Elementy Kraft&amp;Dele</name>
-    <quantity>100</quantity>
+    <quantity>40</quantity>
     <ean>5901638110282</ean>
     <sku>KD361</sku>
     <category_name></category_name>
@@ -5091,7 +5091,7 @@
   <product>
     <product_id>67635926</product_id>
     <name>AGREGAT PRĄDOTWÓRCZY INWERTOROWY 7600W</name>
-    <quantity>40</quantity>
+    <quantity>20</quantity>
     <ean>5903957005898</ean>
     <sku>KD682</sku>
     <category_name>Dom i Ogród/Narzędzia/Agregaty prądotwórcze</category_name>
@@ -5347,7 +5347,7 @@
   <product>
     <product_id>67635948</product_id>
     <name>Szlifierka Stołowa 1800W 230V Kamień 2x 150x12,7 mm 2980 RPM Kraft&amp;Dele</name>
-    <quantity>300</quantity>
+    <quantity>250</quantity>
     <ean>5903957009636</ean>
     <sku>KD566</sku>
     <category_name></category_name>
@@ -5971,7 +5971,7 @@
   <product>
     <product_id>67636001</product_id>
     <name>Wózek Spawalniczy Spawek Szuflady 75 kg Kraft&amp;Dele</name>
-    <quantity>200</quantity>
+    <quantity>150</quantity>
     <ean>5903957005249</ean>
     <sku>KD374</sku>
     <category_name></category_name>
@@ -6243,7 +6243,7 @@
   <product>
     <product_id>67636022</product_id>
     <name>KLUCZE PŁASKO-OCZKOWE 6-24MM ZESTAW 16 ELEMENTÓW KD10932</name>
-    <quantity>18</quantity>
+    <quantity>3</quantity>
     <ean>5903175333322</ean>
     <sku>KD10932</sku>
     <category_name>Motoryzacja/Narzędzia i sprzęt warsztatowy/Narzędzia ręczne/Klucze</category_name>
@@ -6275,7 +6275,7 @@
   <product>
     <product_id>67636024</product_id>
     <name>KLUCZE PŁASKO-OCZKOWE 12 ELEMENTÓW 6-32MM ETUI KD10926</name>
-    <quantity>300</quantity>
+    <quantity>250</quantity>
     <ean>5903175333261</ean>
     <sku>KD10926</sku>
     <category_name>Motoryzacja/Narzędzia i sprzęt warsztatowy/Narzędzia ręczne/Klucze</category_name>
@@ -7891,7 +7891,7 @@
   <product>
     <product_id>67636167</product_id>
     <name>Wąż Spiralny Pneumatyczny do Kompresora Kraft&amp;Dele 5x12 mm 5 m</name>
-    <quantity>300</quantity>
+    <quantity>250</quantity>
     <ean>5903957002552</ean>
     <sku>KD670</sku>
     <category_name></category_name>
@@ -8611,7 +8611,7 @@
   <product>
     <product_id>67636220</product_id>
     <name>Gąbka polerska twarda 180mm gwint M14 biała</name>
-    <quantity>100</quantity>
+    <quantity>40</quantity>
     <ean>4964894028792</ean>
     <sku>KD1599</sku>
     <category_name></category_name>
@@ -9011,7 +9011,7 @@
   <product>
     <product_id>67636258</product_id>
     <name>Otwornica Diamentowa do Gresu Kraft&amp;Dele 6 mm</name>
-    <quantity>20</quantity>
+    <quantity>13</quantity>
     <ean>5903957002293</ean>
     <sku>KD11220</sku>
     <category_name></category_name>
@@ -9699,7 +9699,7 @@
   <product>
     <product_id>67636327</product_id>
     <name>Łańcuch do piły 16" Kraft&amp;Dele</name>
-    <quantity>150</quantity>
+    <quantity>18</quantity>
     <ean>5903957009179</ean>
     <sku>KD11953</sku>
     <category_name></category_name>
@@ -10355,7 +10355,7 @@
   <product>
     <product_id>67636382</product_id>
     <name>ZESTAW WIERTEŁ SĘKOWNIKÓW I FLEKOWNIKÓW 10 sztuk elementów KRAT&amp;DELE</name>
-    <quantity>40</quantity>
+    <quantity>20</quantity>
     <ean>5903957001227</ean>
     <sku>KD979</sku>
     <category_name></category_name>
@@ -12195,7 +12195,7 @@
   <product>
     <product_id>67636575</product_id>
     <name>TARCZA WIDIOWA DO DREWNA 200MM X 32MM 20T WIDIA KD1020</name>
-    <quantity>3</quantity>
+    <quantity>2</quantity>
     <ean>5901638113207</ean>
     <sku>KD1020</sku>
     <category_name>Dom i Ogród/Narzędzia/Osprzęt do elektronarzędzi/Tarcze</category_name>
@@ -12803,7 +12803,7 @@
   <product>
     <product_id>67636639</product_id>
     <name>WIERTARKA WKRĘTARKA AKUMULATOROWA 18V 1300MAH LI-ION LED WALIZKA KD1566</name>
-    <quantity>200</quantity>
+    <quantity>150</quantity>
     <ean>5901638119513</ean>
     <sku>KD1566</sku>
     <category_name></category_name>
@@ -13171,7 +13171,7 @@
   <product>
     <product_id>67636666</product_id>
     <name>NOŻYCE DO CIĘCIA BLACHY PROSTE 225MM KD10363</name>
-    <quantity>13</quantity>
+    <quantity>11</quantity>
     <ean>5903957001159</ean>
     <sku>KD10363</sku>
     <category_name></category_name>
@@ -13315,7 +13315,7 @@
   <product>
     <product_id>67636681</product_id>
     <name>ZESTAW ŚCIĄGACZY ŁYŻEK DO TAPICERKI DEMONTAŻ 27 ELEMENTÓW KD1130</name>
-    <quantity>8</quantity>
+    <quantity>7</quantity>
     <ean>5901638118844</ean>
     <sku>KD1130</sku>
     <category_name></category_name>
@@ -13923,7 +13923,7 @@
   <product>
     <product_id>67636730</product_id>
     <name>TULEJKI NIEIZOLOWANE 1900 SZTUK KD10495</name>
-    <quantity>100</quantity>
+    <quantity>20</quantity>
     <ean>5903957003375</ean>
     <sku>KD10495</sku>
     <category_name></category_name>
@@ -14403,7 +14403,7 @@
   <product>
     <product_id>67636774</product_id>
     <name>SPAWARKA INWERTOROWA IGBT 330A KD1855 ELEKTRODOWA INWERTEROWA MMA ZESTAW</name>
-    <quantity>200</quantity>
+    <quantity>150</quantity>
     <ean>5903175333032</ean>
     <sku>KD1855</sku>
     <category_name>Dom i Ogród/Narzędzia/Spawarki/Spawarki inwertorowe</category_name>
@@ -14536,7 +14536,7 @@
     <sku>KD1733</sku>
     <category_name></category_name>
     <manufacturer_name>KRAFT&amp;DELE</manufacturer_name>
-    <price>1554.00</price>
+    <price>2056.50</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
     <weight>56</weight>
@@ -14883,7 +14883,7 @@
   <product>
     <product_id>67636824</product_id>
     <name>GWINTOWNIKI I NARZYNKI 110 ELEMENTÓW ZESTAW</name>
-    <quantity>150</quantity>
+    <quantity>100</quantity>
     <ean>5901638119605</ean>
     <sku>KD10250</sku>
     <category_name>Motoryzacja/Narzędzia i sprzęt warsztatowy/Narzędzia ręczne/Gwintowniki</category_name>
@@ -15139,7 +15139,7 @@
   <product>
     <product_id>67636845</product_id>
     <name>GRZECHOTKA TELESKOPOWA KLUCZ NASADOWY 3/8" KD10326</name>
-    <quantity>40</quantity>
+    <quantity>20</quantity>
     <ean>5903175330017</ean>
     <sku>KD10326</sku>
     <category_name>Motoryzacja/Narzędzia i sprzęt warsztatowy/Narzędzia ręczne/Klucze</category_name>
@@ -15187,7 +15187,7 @@
   <product>
     <product_id>67636850</product_id>
     <name>ZESTAW KLUCZY NASADOWYCH 72EL GRZECHOTKA TORX</name>
-    <quantity>15</quantity>
+    <quantity>13</quantity>
     <ean>5903957000756</ean>
     <sku>KD10833</sku>
     <category_name></category_name>
@@ -15507,7 +15507,7 @@
   <product>
     <product_id>67636881</product_id>
     <name>GRZECHOTKA WYGIĘTA Z POKRĘTŁEM 3/8 CAL NASADKI 72T</name>
-    <quantity>0</quantity>
+    <quantity>1</quantity>
     <ean>5903175333926</ean>
     <sku>KD11010</sku>
     <category_name>Motoryzacja/Narzędzia i sprzęt warsztatowy/Narzędzia ręczne/Klucze</category_name>
@@ -15651,7 +15651,7 @@
   <product>
     <product_id>67636891</product_id>
     <name>LEŻANKA SAMOCHODOWA WARSZTATOWA WÓZEK 6 KÓŁEK</name>
-    <quantity>200</quantity>
+    <quantity>150</quantity>
     <ean>5903957008325</ean>
     <sku>KD10760</sku>
     <category_name></category_name>
@@ -15859,7 +15859,7 @@
   <product>
     <product_id>67636915</product_id>
     <name>ZESTAW NASADEK KLUCZY NASADOWYCH 1/2" 10-24MM 10EL</name>
-    <quantity>0</quantity>
+    <quantity>1</quantity>
     <ean>5901638118011</ean>
     <sku>KD10226</sku>
     <category_name>Motoryzacja/Narzędzia i sprzęt warsztatowy/Narzędzia ręczne/Klucze</category_name>
@@ -16675,7 +16675,7 @@
   <product>
     <product_id>67637032</product_id>
     <name>Kątownik Magnetyczny Spawalniczy 5" Cali Kraft&amp;Dele KD1899 34.5 KG</name>
-    <quantity>200</quantity>
+    <quantity>150</quantity>
     <ean>5903175330628</ean>
     <sku>KD1899</sku>
     <category_name></category_name>
@@ -16883,7 +16883,7 @@
   <product>
     <product_id>67637058</product_id>
     <name>Pistolet do Piany Pianki Montażowej Kraft&amp;Dele</name>
-    <quantity>250</quantity>
+    <quantity>200</quantity>
     <ean>5903957013466</ean>
     <sku>KD2130</sku>
     <category_name></category_name>
@@ -17203,7 +17203,7 @@
   <product>
     <product_id>67637081</product_id>
     <name>Taśma miernicza 10m miara Kraft&amp;Dele KD10294</name>
-    <quantity>300</quantity>
+    <quantity>200</quantity>
     <ean>5901638118967</ean>
     <sku>KD10294</sku>
     <category_name>Dom i Ogród/Narzędzia/Przyrządy miernicze/Miary i taśmy</category_name>
@@ -17875,7 +17875,7 @@
   <product>
     <product_id>67637157</product_id>
     <name>ODKURZACZ PRZEMYSŁOWY NA MOKRO SUCHO 1200W 20L</name>
-    <quantity>40</quantity>
+    <quantity>17</quantity>
     <ean>5901638115621</ean>
     <sku>KD483</sku>
     <category_name></category_name>
@@ -18883,12 +18883,12 @@
   <product>
     <product_id>67637282</product_id>
     <name>Listwa do pilarki zagłębiarki Szyna prowadząca 2x700mm Kraft&amp;Dele</name>
-    <quantity>0</quantity>
+    <quantity>300</quantity>
     <ean>5903175338662</ean>
     <sku>KD10196</sku>
     <category_name></category_name>
     <manufacturer_name>KRAFT&amp;DELE</manufacturer_name>
-    <price>188.10</price>
+    <price>222.25</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
     <weight>1.5</weight>
@@ -19603,7 +19603,7 @@
   <product>
     <product_id>67637376</product_id>
     <name>KOSZULKI RURKI TERMOKURCZLIWE ZESTAW 100 SZTUK KD10919</name>
-    <quantity>200</quantity>
+    <quantity>150</quantity>
     <ean>5903175339997</ean>
     <sku>KD10919</sku>
     <category_name></category_name>
@@ -20067,7 +20067,7 @@
   <product>
     <product_id>67637456</product_id>
     <name>Agregat Prądotwórczy Przenośny Trójfazowy Kraft&amp;Dele 3000 W Benzyna</name>
-    <quantity>40</quantity>
+    <quantity>20</quantity>
     <ean>5901638119353</ean>
     <sku>KD139</sku>
     <category_name>Dom i Ogród/Narzędzia/Agregaty prądotwórcze</category_name>
@@ -20563,7 +20563,7 @@
   <product>
     <product_id>67637518</product_id>
     <name>Pistolet Lakierniczy 0,8mm 125 ml HVLP 4 Bar Kraft&amp;Dele</name>
-    <quantity>150</quantity>
+    <quantity>100</quantity>
     <ean>5903957012933</ean>
     <sku>KD2111</sku>
     <category_name></category_name>
@@ -21235,7 +21235,7 @@
   <product>
     <product_id>67637568</product_id>
     <name>Pistolet Lakierniczy 600ml 5 bar 3 Dysze 1,3-1,8 mm 90-170 l/min Kraft&amp;Dele</name>
-    <quantity>100</quantity>
+    <quantity>40</quantity>
     <ean>5903957012964</ean>
     <sku>KD2114</sku>
     <category_name></category_name>
@@ -21699,7 +21699,7 @@
   <product>
     <product_id>67637606</product_id>
     <name>Wózek Składany Platforma Transportowy Magazynowy 150 kg Kraft&amp;Dele</name>
-    <quantity>20</quantity>
+    <quantity>19</quantity>
     <ean>5903957013572</ean>
     <sku>KD3093</sku>
     <category_name></category_name>
@@ -21827,7 +21827,7 @@
   <product>
     <product_id>67637621</product_id>
     <name>Pompa Zatapialna Wody Czystej Brudnej W.D.S. 2100W 2" 15.000 l/h + Pływak</name>
-    <quantity>20</quantity>
+    <quantity>0</quantity>
     <ean>5903957012131</ean>
     <sku>WDS2420</sku>
     <category_name></category_name>
@@ -22147,7 +22147,7 @@
   <product>
     <product_id>67637645</product_id>
     <name>Zestaw do Wyciskania Tłoczków Hamulcowych 35 Elementów Kraft&amp;Dele</name>
-    <quantity>300</quantity>
+    <quantity>250</quantity>
     <ean>5903957014791</ean>
     <sku>KD12524</sku>
     <category_name></category_name>
@@ -22659,7 +22659,7 @@
   <product>
     <product_id>67637685</product_id>
     <name>SPAWARKA INWERTOROWA INWERTEROWA 330A LCD MMA IGBT TIG LIFT MASKA PRZEWODY</name>
-    <quantity>11</quantity>
+    <quantity>2</quantity>
     <ean>5903957013176</ean>
     <sku>KD1784</sku>
     <category_name>Dom i Ogród/Narzędzia/Spawarki/Spawarki inwertorowe</category_name>
@@ -22819,7 +22819,7 @@
   <product>
     <product_id>67637696</product_id>
     <name>Kompresor Olejowy 100l 8 bar 2 Tłoki 2880RPM 320 l/min 3KW Kraft&amp;Dele</name>
-    <quantity>200</quantity>
+    <quantity>150</quantity>
     <ean>5903957013633</ean>
     <sku>KD4065</sku>
     <category_name></category_name>
@@ -22931,7 +22931,7 @@
   <product>
     <product_id>67637713</product_id>
     <name>Nakrętka Uchwyt Motylek do Wyważarki Felg Kraft&amp;Dele</name>
-    <quantity>40</quantity>
+    <quantity>20</quantity>
     <ean>5903957015552</ean>
     <sku>KD5914</sku>
     <category_name></category_name>
@@ -23043,7 +23043,7 @@
   <product>
     <product_id>67637720</product_id>
     <name>Podnośnik Samochodowy 3,5T Niskoprofilowy Punktowy Hydrauliczny Kraft&amp;Dele</name>
-    <quantity>100</quantity>
+    <quantity>20</quantity>
     <ean>5903957005188</ean>
     <sku>KD1309</sku>
     <category_name></category_name>
@@ -23459,7 +23459,7 @@
   <product>
     <product_id>67637755</product_id>
     <name>Solidny Organizer na Narzędzia Zawieszany 3 Poziomy 560x305x355 mm</name>
-    <quantity>40</quantity>
+    <quantity>20</quantity>
     <ean>5903957015194</ean>
     <sku>KD3232</sku>
     <category_name></category_name>
@@ -23619,7 +23619,7 @@
   <product>
     <product_id>67637770</product_id>
     <name>Osuszacz Powietrza Pochłaniacz Wilgoci 330 ml / 24 h 800 ml 35W Kraft&amp;Dele</name>
-    <quantity>40</quantity>
+    <quantity>20</quantity>
     <ean>5903957016368</ean>
     <sku>KD11786</sku>
     <category_name></category_name>
@@ -24355,7 +24355,7 @@
   <product>
     <product_id>67637827</product_id>
     <name>Podnośnik Nożycowy Automatyczny Samochodowy Warsztatowy 3,8T 230V 2,2kW</name>
-    <quantity>12</quantity>
+    <quantity>11</quantity>
     <ean>5903957014661</ean>
     <sku>KD5822_2K</sku>
     <category_name></category_name>
@@ -25891,7 +25891,7 @@
   <product>
     <product_id>67637966</product_id>
     <name>Przyłbica Spawalnicza Samościemniająca 42x92mm 9-13 DIN EN175 Kraft&amp;Dele</name>
-    <quantity>20</quantity>
+    <quantity>15</quantity>
     <ean>5903957000534</ean>
     <sku>KD890</sku>
     <category_name></category_name>
@@ -25923,7 +25923,7 @@
   <product>
     <product_id>67637968</product_id>
     <name>Piaskarka Syfonowa Pneumatyczna 10 L 80-120 PSI Pistolet Kraft&amp;Dele</name>
-    <quantity>250</quantity>
+    <quantity>200</quantity>
     <ean>5903957015484</ean>
     <sku>KD5932</sku>
     <category_name></category_name>
@@ -28115,12 +28115,12 @@
   <product>
     <product_id>67638171</product_id>
     <name>Przedłużacz Listwa Zasilająca Sieciowa Czarna 5 Gniazda 230V 1,5M KD4000-CZ</name>
-    <quantity>0</quantity>
+    <quantity>300</quantity>
     <ean>5903175338433</ean>
     <sku>KD4000-CZ</sku>
     <category_name>Dom i Ogród/Budownictwo i Akcesoria/Elektryka i akcesoria/Przedłużacze</category_name>
     <manufacturer_name>KRAFT&amp;DELE</manufacturer_name>
-    <price>44.00</price>
+    <price>57.20</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
     <weight>2</weight>
