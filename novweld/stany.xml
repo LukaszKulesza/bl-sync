@@ -415,7 +415,7 @@
     <sku>080-00-001</sku>
     <name>Przyłbica spawalnicza z klapką 90 × 110 mm</name>
     <ean>5900391204665</ean>
-    <quantity>500</quantity>
+    <quantity>459</quantity>
     <price>82.13</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -755,7 +755,7 @@
     <sku>082-114-134</sku>
     <name>Osłona z poliwęglanu 114 × 134 mm</name>
     <ean>5900391235249</ean>
-    <quantity>120</quantity>
+    <quantity>200</quantity>
     <price>5.03</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -1745,7 +1745,7 @@
     <sku>SP15RE16</sku>
     <name>Elektroda wolframowa (WLa15 złota) 1.6 × 175 mm</name>
     <ean>5900391200100</ean>
-    <quantity>126</quantity>
+    <quantity>109</quantity>
     <price>25.19</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -1755,7 +1755,7 @@
     <sku>SP15RE16</sku>
     <name>Elektroda wolframowa (WLa15 złota) 1.6 × 175 mm</name>
     <ean>5900391200100</ean>
-    <quantity>126</quantity>
+    <quantity>109</quantity>
     <price>25.19</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -1765,7 +1765,7 @@
     <sku>SP15RE16</sku>
     <name>Elektroda wolframowa (WLa15 złota) 1.6 × 175 mm</name>
     <ean>5900391200100</ean>
-    <quantity>126</quantity>
+    <quantity>109</quantity>
     <price>25.19</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -1775,7 +1775,7 @@
     <sku>SP15RE16</sku>
     <name>Elektroda wolframowa (WLa15 złota) 1.6 × 175 mm</name>
     <ean>5900391200100</ean>
-    <quantity>126</quantity>
+    <quantity>109</quantity>
     <price>25.19</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -2785,7 +2785,7 @@
     <sku>SP130-01-002</sku>
     <name>Płyn antyodpryskowy 5l</name>
     <ean>5900391226018</ean>
-    <quantity>63</quantity>
+    <quantity>68</quantity>
     <price>80.59</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -3165,7 +3165,7 @@
     <sku>SP125-00-175</sku>
     <name>Termokredka SPARTUS® 175 °C [ 347 °F ]</name>
     <ean>5900391225530</ean>
-    <quantity>0</quantity>
+    <quantity>3</quantity>
     <price>105.67</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -3565,7 +3565,7 @@
     <sku>SP-200A</sku>
     <name>Uchwyt elektrodowy SPARTUS® 200A</name>
     <ean>5900391204221</ean>
-    <quantity>15</quantity>
+    <quantity>22</quantity>
     <price>105.40</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -6785,7 +6785,7 @@
     <sku>082-114-133</sku>
     <name>Osłona z poliwęglanu 114 × 133 mm</name>
     <ean>5900391235232</ean>
-    <quantity>815</quantity>
+    <quantity>875</quantity>
     <price>5.03</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -8785,7 +8785,7 @@
     <sku>SPBOX3-P45H-045</sku>
     <name>CUT BOX pasujący do uchwytu SP45HY</name>
     <ean>5900391231586</ean>
-    <quantity>1606</quantity>
+    <quantity>1616</quantity>
     <price>873.36</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -8795,7 +8795,7 @@
     <sku>SPBOX3-P45M-045</sku>
     <name>CUT BOX pasujący do uchwytu SP45MY</name>
     <ean>5900391231593</ean>
-    <quantity>1606</quantity>
+    <quantity>1616</quantity>
     <price>868.41</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -9095,7 +9095,7 @@
     <sku>080-10-330XT</sku>
     <name>Przyłbica SPARTUS® Pro 330XT z filtrem true color</name>
     <ean>5900391242131</ean>
-    <quantity>19</quantity>
+    <quantity>27</quantity>
     <price>546.93</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -10155,7 +10155,7 @@
     <sku>SP010-23-600L</sku>
     <name>[OUTLET] Kątownik 375x100x600 (lewy)</name>
     <ean>5900391231852</ean>
-    <quantity>19</quantity>
+    <quantity>13</quantity>
     <price>1855.95</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -10165,7 +10165,7 @@
     <sku>SP010-23-600L</sku>
     <name>[OUTLET] Kątownik 375x100x600 (lewy)</name>
     <ean>5900391231852</ean>
-    <quantity>19</quantity>
+    <quantity>13</quantity>
     <price>1855.95</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -10175,7 +10175,7 @@
     <sku>SP010-23-600L</sku>
     <name>[OUTLET] Kątownik 375x100x600 (lewy)</name>
     <ean>5900391231852</ean>
-    <quantity>19</quantity>
+    <quantity>13</quantity>
     <price>1855.95</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -10185,7 +10185,7 @@
     <sku>SP010-23-600L</sku>
     <name>[OUTLET] Kątownik 375x100x600 (lewy)</name>
     <ean>5900391231852</ean>
-    <quantity>19</quantity>
+    <quantity>13</quantity>
     <price>1855.95</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -10195,7 +10195,7 @@
     <sku>SP010-23-600L</sku>
     <name>[OUTLET] Kątownik 375x100x600 (lewy)</name>
     <ean>5900391231852</ean>
-    <quantity>19</quantity>
+    <quantity>13</quantity>
     <price>1855.95</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -10205,7 +10205,7 @@
     <sku>SP010-23-600L</sku>
     <name>[OUTLET] Kątownik 375x100x600 (lewy)</name>
     <ean>5900391231852</ean>
-    <quantity>19</quantity>
+    <quantity>13</quantity>
     <price>1855.95</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -10215,7 +10215,7 @@
     <sku>SP010-23-600L</sku>
     <name>[OUTLET] Kątownik 375x100x600 (lewy)</name>
     <ean>5900391231852</ean>
-    <quantity>19</quantity>
+    <quantity>13</quantity>
     <price>1855.95</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -10225,7 +10225,7 @@
     <sku>SP010-23-600L</sku>
     <name>[OUTLET] Kątownik 375x100x600 (lewy)</name>
     <ean>5900391231852</ean>
-    <quantity>19</quantity>
+    <quantity>13</quantity>
     <price>1855.95</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -10235,7 +10235,7 @@
     <sku>SP010-23-600L</sku>
     <name>[OUTLET] Kątownik 375x100x600 (lewy)</name>
     <ean>5900391231852</ean>
-    <quantity>19</quantity>
+    <quantity>13</quantity>
     <price>1855.95</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -10245,7 +10245,7 @@
     <sku>SP010-23-600L</sku>
     <name>[OUTLET] Kątownik 375x100x600 (lewy)</name>
     <ean>5900391231852</ean>
-    <quantity>19</quantity>
+    <quantity>13</quantity>
     <price>1855.95</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -10925,7 +10925,7 @@
     <sku>53CS10</sku>
     <name>Sitko - CUPSYSTEM #10</name>
     <ean>5900391243206</ean>
-    <quantity>0</quantity>
+    <quantity>2</quantity>
     <price>32.09</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -11035,7 +11035,7 @@
     <sku>080-10-130XT</sku>
     <name>Przyłbica SPARTUS® Easy 130XT (filtr true color)</name>
     <ean>5900391001004</ean>
-    <quantity>28</quantity>
+    <quantity>36</quantity>
     <price>366.71</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -11095,7 +11095,7 @@
     <sku>080-10-930XT</sku>
     <name>Przyłbica SPARTUS Pro 930XT (filtr true color)</name>
     <ean>5900391001035</ean>
-    <quantity>29</quantity>
+    <quantity>32</quantity>
     <price>634.46</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -13425,7 +13425,7 @@
     <sku>SP-WRC400</sku>
     <name>Chłodnica WRC400</name>
     <ean>5900391244739</ean>
-    <quantity>43</quantity>
+    <quantity>45</quantity>
     <price>1876.33</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -13725,7 +13725,7 @@
     <sku>SPBOX3-P45H-045-M</sku>
     <name>CUT BOX pasujący do uchwytu SP45HY (średni)</name>
     <ean>5900391247549</ean>
-    <quantity>1606</quantity>
+    <quantity>1616</quantity>
     <price>4736.17</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -13735,7 +13735,7 @@
     <sku>SPBOX3-P45H-045-L</sku>
     <name>CUT BOX pasujący do uchwytu SP45HY (duży)</name>
     <ean>5900391247556</ean>
-    <quantity>1606</quantity>
+    <quantity>1616</quantity>
     <price>9472.33</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -13745,7 +13745,7 @@
     <sku>SPBOX3-P45M-045-M</sku>
     <name>CUT BOX pasujący do uchwytu SP45MY (średni)</name>
     <ean>5900391247563</ean>
-    <quantity>1606</quantity>
+    <quantity>1616</quantity>
     <price>4716.11</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -15295,7 +15295,7 @@
     <sku>M-316LSI-12-S200</sku>
     <name>Drut spawalniczy ER316LSi D200 5kg 1.2mm</name>
     <ean>5900391250907</ean>
-    <quantity>1</quantity>
+    <quantity>2</quantity>
     <price>294.39</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -15855,7 +15855,7 @@
     <sku>SP050-90-005</sku>
     <name>Płyn chłodniczy do spawarek laserowych SPARTUS LaserFrost 5l</name>
     <ean>5900391252345</ean>
-    <quantity>41</quantity>
+    <quantity>46</quantity>
     <price>246.06</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -15925,7 +15925,7 @@
     <sku>CNC-3050-30</sku>
     <name>EMUCOOLANT - Chłodziwo do stołów CNC - 27l</name>
     <ean>5900391243701</ean>
-    <quantity>1</quantity>
+    <quantity>0</quantity>
     <price>1933.84</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -15945,7 +15945,7 @@
     <sku>T-ER70S-6-20-500</sku>
     <name>Pręt spawalniczy ER70S-6 2.0mm 5kg</name>
     <ean>5900391251874</ean>
-    <quantity>16</quantity>
+    <quantity>28</quantity>
     <price>109.88</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -16175,7 +16175,7 @@
     <sku>SP130-20-005</sku>
     <name>Płyn chłodniczy SPARTUS MaxCoolant 5l</name>
     <ean>5900391253533</ean>
-    <quantity>162</quantity>
+    <quantity>163</quantity>
     <price>151.25</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -17035,7 +17035,7 @@
     <sku>SP170-75-025S</sku>
     <name>Szczotka pędzelkowa fi 25mm, drut nierdzewny falisty 0,3mm, trzpień 6mm</name>
     <ean>5900391256022</ean>
-    <quantity>0</quantity>
+    <quantity>30</quantity>
     <price>13.21</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -19575,7 +19575,7 @@
     <sku>SP028-70-110</sku>
     <name>Zacisk szybkomocujący 120x300mm</name>
     <ean>5900391257654</ean>
-    <quantity>25</quantity>
+    <quantity>27</quantity>
     <price>326.10</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -19585,7 +19585,7 @@
     <sku>SP028-70-110</sku>
     <name>Zacisk szybkomocujący 120x300mm</name>
     <ean>5900391257654</ean>
-    <quantity>25</quantity>
+    <quantity>27</quantity>
     <price>326.10</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -19845,7 +19845,7 @@
     <sku>SP028-60-010N</sku>
     <name>Trzpień szybkomocujący z rączką azotowany fi 28x50mm</name>
     <ean>5900391257807</ean>
-    <quantity>11</quantity>
+    <quantity>15</quantity>
     <price>238.56</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -19855,7 +19855,7 @@
     <sku>SP028-60-010N</sku>
     <name>Trzpień szybkomocujący z rączką azotowany fi 28x50mm</name>
     <ean>5900391257807</ean>
-    <quantity>11</quantity>
+    <quantity>15</quantity>
     <price>238.56</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -20695,7 +20695,7 @@
     <sku>XPROCUT70CNC-PAK-80H-6</sku>
     <name>XPro CUT 70CNC pakiet</name>
     <ean>5900391006511</ean>
-    <quantity>0</quantity>
+    <quantity>1</quantity>
     <price>5644.29</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -20705,7 +20705,7 @@
     <sku>XPROCUT70CNC-PAK-80M-6</sku>
     <name>XPro CUT 70CNC pakiet z uchwytem SP80M 6m</name>
     <ean>5900391010211</ean>
-    <quantity>0</quantity>
+    <quantity>1</quantity>
     <price>6067.72</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
@@ -21305,7 +21305,7 @@
     <sku>SP050-50-250X</sku>
     <name>Moduł podstawowy L=5m h=2.25m z drzwiami przesuwnymi 2m i wizjerem oraz systemami kontroli dostępu</name>
     <ean>5900391013106</ean>
-    <quantity>6</quantity>
+    <quantity>5</quantity>
     <price>20095.17</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
