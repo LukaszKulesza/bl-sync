@@ -371,7 +371,7 @@
   <product>
     <product_id>67635482</product_id>
     <name>MIERNIK TESTER POZIOMU KOMPRESJI SPRĘŻANIA SILNIKA 0-20 BAR KRAFT&amp;DELE</name>
-    <quantity>200</quantity>
+    <quantity>0</quantity>
     <ean>5903175338358</ean>
     <sku>KD10522</sku>
     <category_name></category_name>
@@ -851,12 +851,12 @@
   <product>
     <product_id>67635528</product_id>
     <name>Kraft&amp;Dele Zestaw narzędzi Haczyków 9 Elementów</name>
-    <quantity>0</quantity>
+    <quantity>300</quantity>
     <ean>5903957002408</ean>
     <sku>KD10959</sku>
     <category_name></category_name>
     <manufacturer_name>KRAFT&amp;DELE</manufacturer_name>
-    <price>39.60</price>
+    <price>50.60</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
     <weight>0.67</weight>
@@ -1635,7 +1635,7 @@
   <product>
     <product_id>67635609</product_id>
     <name>Zestaw Młotków Fiberglass 8 Sztuk 27,5-40 cm 100-1500 g. Kraft&amp;Dele</name>
-    <quantity>200</quantity>
+    <quantity>150</quantity>
     <ean>5901638116185</ean>
     <sku>KD232</sku>
     <category_name>Dom i Ogród/Narzędzia/Młotki, przecinaki i dłuta</category_name>
@@ -3731,7 +3731,7 @@
   <product>
     <product_id>67635799</product_id>
     <name>Rębak do drewna 7T 2200W Kraft&amp;Dele KD5207</name>
-    <quantity>7</quantity>
+    <quantity>6</quantity>
     <ean>5903957006024</ean>
     <sku>KD5207</sku>
     <category_name></category_name>
@@ -4163,12 +4163,12 @@
   <product>
     <product_id>67635841</product_id>
     <name>MOCNY MŁOT WYBURZENIOWY UDAROWY 2650W SDS 25J</name>
-    <quantity>0</quantity>
+    <quantity>300</quantity>
     <ean>5903175336712</ean>
     <sku>KD1736</sku>
     <category_name></category_name>
     <manufacturer_name>KRAFT&amp;DELE</manufacturer_name>
-    <price>526.40</price>
+    <price>627.20</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
     <weight>10</weight>
@@ -5651,7 +5651,7 @@
   <product>
     <product_id>67635970</product_id>
     <name>Młotowiertarka 2650 W 230 V 1300 RPM 5500 BPM SDS + Wymienne Futerko</name>
-    <quantity>10</quantity>
+    <quantity>8</quantity>
     <ean>5903957011271</ean>
     <sku>KD3075</sku>
     <category_name></category_name>
@@ -6451,7 +6451,7 @@
   <product>
     <product_id>67636039</product_id>
     <name>Pistolet do Ropowania 1 L 1000 ml Kraft&amp;Dele</name>
-    <quantity>300</quantity>
+    <quantity>250</quantity>
     <ean>5903957011578</ean>
     <sku>KD10633</sku>
     <category_name></category_name>
@@ -6723,12 +6723,12 @@
   <product>
     <product_id>67636064</product_id>
     <name>Imadło obrotowe Wielokątne 360° 80 mm Kraft&amp;Dele</name>
-    <quantity>0</quantity>
+    <quantity>300</quantity>
     <ean>5903957002521</ean>
     <sku>KD10684</sku>
     <category_name></category_name>
     <manufacturer_name>KRAFT&amp;DELE</manufacturer_name>
-    <price>57.20</price>
+    <price>61.60</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
     <weight>2</weight>
@@ -7491,7 +7491,7 @@
   <product>
     <product_id>67636128</product_id>
     <name>Szczypce Długie Wygięte 45° Kraft&amp;Dele</name>
-    <quantity>100</quantity>
+    <quantity>40</quantity>
     <ean>5903957001050</ean>
     <sku>KD10816</sku>
     <category_name>Dom i Ogród/Narzędzia/Szczypce, nożyce, obcęgi</category_name>
@@ -7699,7 +7699,7 @@
   <product>
     <product_id>67636145</product_id>
     <name>Profesjonalny Zestaw Bitów do Wkrętarek 56 Elementów Kraft&amp;Dele</name>
-    <quantity>19</quantity>
+    <quantity>18</quantity>
     <ean>5903957001838</ean>
     <sku>KD10471</sku>
     <category_name>Dom i Ogród/Narzędzia/Osprzęt do elektronarzędzi/Bity</category_name>
@@ -9827,7 +9827,7 @@
   <product>
     <product_id>67636337</product_id>
     <name>PRZECINARKA DO PANELI LAMINOWANYCH 9" Kraft&amp;Dele</name>
-    <quantity>14</quantity>
+    <quantity>13</quantity>
     <ean>5903957007908</ean>
     <sku>KD635</sku>
     <category_name></category_name>
@@ -11555,7 +11555,7 @@
   <product>
     <product_id>67636501</product_id>
     <name>Szlifierka Oscylacyjna do Gipsu Drewna Metalu Kraft&amp;Dele 450W 230V</name>
-    <quantity>8</quantity>
+    <quantity>6</quantity>
     <ean>5903175330246</ean>
     <sku>KD1676</sku>
     <category_name></category_name>
@@ -11795,7 +11795,7 @@
   <product>
     <product_id>67636528</product_id>
     <name>OSTRZAŁKA DO WIERTEŁ, FREZÓW, GWINTOWNIKÓW NA WKRĘTARKĘ 2-12,5mm KD10577</name>
-    <quantity>200</quantity>
+    <quantity>150</quantity>
     <ean>5903957006949</ean>
     <sku>KD10577</sku>
     <category_name></category_name>
@@ -14515,12 +14515,12 @@
   <product>
     <product_id>67636785</product_id>
     <name>MOCNY MŁOT WYBURZENIOWY UDAROWY 3200W 55J KD1738</name>
-    <quantity>0</quantity>
+    <quantity>40</quantity>
     <ean>5903175302892</ean>
     <sku>KD1738</sku>
     <category_name></category_name>
     <manufacturer_name>KRAFT&amp;DELE</manufacturer_name>
-    <price>1612.50</price>
+    <price>2067.00</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
     <weight>36.5</weight>
@@ -14883,7 +14883,7 @@
   <product>
     <product_id>67636824</product_id>
     <name>GWINTOWNIKI I NARZYNKI 110 ELEMENTÓW ZESTAW</name>
-    <quantity>100</quantity>
+    <quantity>40</quantity>
     <ean>5901638119605</ean>
     <sku>KD10250</sku>
     <category_name>Motoryzacja/Narzędzia i sprzęt warsztatowy/Narzędzia ręczne/Gwintowniki</category_name>
@@ -15891,7 +15891,7 @@
   <product>
     <product_id>67636917</product_id>
     <name>WIERTŁA SAMOCENTRUJĄCE DO DREWNA IMBUS 2-4,5MM 4EL</name>
-    <quantity>4</quantity>
+    <quantity>0</quantity>
     <ean>5903957005317</ean>
     <sku>KD11209</sku>
     <category_name></category_name>
@@ -17187,12 +17187,12 @@
   <product>
     <product_id>67637076</product_id>
     <name>Zestaw Śrubokrętów Wkretaków 6 Sztuk Kraft&amp;Dele</name>
-    <quantity>0</quantity>
+    <quantity>300</quantity>
     <ean>5901638117939</ean>
     <sku>KD10218</sku>
     <category_name>Dom i Ogród/Narzędzia/Wkrętaki</category_name>
     <manufacturer_name>KRAFT&amp;DELE</manufacturer_name>
-    <price>26.40</price>
+    <price>33.00</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
     <weight>1</weight>
@@ -17219,7 +17219,7 @@
   <product>
     <product_id>67637081</product_id>
     <name>Taśma miernicza 10m miara Kraft&amp;Dele KD10294</name>
-    <quantity>100</quantity>
+    <quantity>40</quantity>
     <ean>5901638118967</ean>
     <sku>KD10294</sku>
     <category_name>Dom i Ogród/Narzędzia/Przyrządy miernicze/Miary i taśmy</category_name>
@@ -18563,7 +18563,7 @@
   <product>
     <product_id>67637256</product_id>
     <name>Pas transportowy jednopunktowy Kraft&amp;Dele KD1321 6m/50mm/5t</name>
-    <quantity>300</quantity>
+    <quantity>250</quantity>
     <ean>5901638117175</ean>
     <sku>KD1321</sku>
     <category_name></category_name>
@@ -19091,7 +19091,7 @@
   <product>
     <product_id>67637302</product_id>
     <name>KOMPRESOR OLEJOWY SPRĘŻARKA 300L 400V 3 TŁOKI SEPARATOR KD1411</name>
-    <quantity>100</quantity>
+    <quantity>40</quantity>
     <ean>5903175330161</ean>
     <sku>KD1411</sku>
     <category_name></category_name>
@@ -19123,7 +19123,7 @@
   <product>
     <product_id>67637305</product_id>
     <name>Pas transportowy Pas Transportowy Dwupunktowy 6m/35mm/2t Kraft Dele</name>
-    <quantity>20</quantity>
+    <quantity>12</quantity>
     <ean>0755886988613</ean>
     <sku>KD1328</sku>
     <category_name></category_name>
@@ -19651,12 +19651,12 @@
   <product>
     <product_id>67637383</product_id>
     <name>STOŁEK TELESKOPOWY TURYSTYCZNY KRZESŁO WĘDKARSKIE SKŁADANE PRZENOŚNE</name>
-    <quantity>0</quantity>
+    <quantity>300</quantity>
     <ean>5903957009674</ean>
     <sku>KD10747</sku>
     <category_name></category_name>
     <manufacturer_name>KRAFT&amp;DELE</manufacturer_name>
-    <price>39.60</price>
+    <price>46.20</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
     <weight>0</weight>
@@ -19891,12 +19891,12 @@
   <product>
     <product_id>67637432</product_id>
     <name>Agregat prądotwórczy przenośny trójfazowy Kraft&amp;Dele 3500 W benzyna</name>
-    <quantity>0</quantity>
+    <quantity>300</quantity>
     <ean>5903957002040</ean>
     <sku>KD161</sku>
     <category_name>Dom i Ogród/Narzędzia/Agregaty prądotwórcze</category_name>
     <manufacturer_name>KRAFT&amp;DELE</manufacturer_name>
-    <price>1009.60</price>
+    <price>1123.20</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
     <weight>40</weight>
@@ -19971,12 +19971,12 @@
   <product>
     <product_id>67637437</product_id>
     <name>LAMPA warsztatowa LED pod maskę latarka USB-C AKU 4000 mAh Haki Kraft&amp;Dele</name>
-    <quantity>0</quantity>
+    <quantity>300</quantity>
     <ean>5903957007403</ean>
     <sku>KD1261</sku>
     <category_name></category_name>
     <manufacturer_name>KRAFT&amp;DELE</manufacturer_name>
-    <price>253.75</price>
+    <price>313.25</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
     <weight>1.75</weight>
@@ -20579,7 +20579,7 @@
   <product>
     <product_id>67637518</product_id>
     <name>Pistolet Lakierniczy 0,8mm 125 ml HVLP 4 Bar Kraft&amp;Dele</name>
-    <quantity>7</quantity>
+    <quantity>4</quantity>
     <ean>5903957012933</ean>
     <sku>KD2111</sku>
     <category_name></category_name>
@@ -21640,7 +21640,7 @@
     <sku>KD12514</sku>
     <category_name></category_name>
     <manufacturer_name>KRAFT&amp;DELE</manufacturer_name>
-    <price>511.00</price>
+    <price>521.50</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
     <weight>8.9</weight>
@@ -25523,7 +25523,7 @@
   <product>
     <product_id>67637931</product_id>
     <name>Stojak Podnośnik do Rur Regulowany Składany Kobyłka Obrotowa Głowica 1340Kg</name>
-    <quantity>9</quantity>
+    <quantity>0</quantity>
     <ean>5903957017556</ean>
     <sku>KD3512</sku>
     <category_name></category_name>
@@ -26355,7 +26355,7 @@
   <product>
     <product_id>67637996</product_id>
     <name>Wózek Ogrodowy Magazynowy Transportowy 300 Kg 75 L Kraft&amp;Dele</name>
-    <quantity>100</quantity>
+    <quantity>40</quantity>
     <ean>5903957019291</ean>
     <sku>KD3127</sku>
     <category_name></category_name>
@@ -26851,12 +26851,12 @@
   <product>
     <product_id>67638048</product_id>
     <name>Przyssawka Próżniowa Akumulatorowa Szyb Uchwyt 240 mm 300 Kg LCD W.D.S.</name>
-    <quantity>0</quantity>
+    <quantity>300</quantity>
     <ean>5903957013817</ean>
     <sku>WDS2692</sku>
     <category_name></category_name>
     <manufacturer_name>KRAFT&amp;DELE</manufacturer_name>
-    <price>253.75</price>
+    <price>192.50</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
     <weight>1.76</weight>
@@ -27347,7 +27347,7 @@
   <product>
     <product_id>67638087</product_id>
     <name>Lampa Warsztatowa Sufitowa 3 Panele Składane LED 90° 80W 8500 lm Kraft&amp;Dele</name>
-    <quantity>20</quantity>
+    <quantity>4</quantity>
     <ean>5903957015958</ean>
     <sku>KD3483</sku>
     <category_name></category_name>
