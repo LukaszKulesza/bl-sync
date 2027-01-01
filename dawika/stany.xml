@@ -195,12 +195,12 @@
   <product>
     <product_id>67635461</product_id>
     <name>AGREGAT PRĄDOTWÓRCZY JEDNOFAZOWY KD138</name>
-    <quantity>0</quantity>
+    <quantity>40</quantity>
     <ean>5901638119346</ean>
     <sku>KD138</sku>
     <category_name>Dom i Ogród/Narzędzia/Agregaty prądotwórcze</category_name>
     <manufacturer_name>KRAFT&amp;DELE</manufacturer_name>
-    <price>913.60</price>
+    <price>1137.60</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
     <weight>40</weight>
@@ -1859,7 +1859,7 @@
   <product>
     <product_id>67635628</product_id>
     <name>Agregat Prądotwórczy Jednofazowy inwertorowy 4,3 KW Benzyna Kraft&amp;Dele</name>
-    <quantity>0</quantity>
+    <quantity>2</quantity>
     <ean>5903957006260</ean>
     <sku>KD698</sku>
     <category_name>Dom i Ogród/Narzędzia/Agregaty prądotwórcze</category_name>
@@ -2611,7 +2611,7 @@
   <product>
     <product_id>67635704</product_id>
     <name>Rampa Najazdy Podjazd Samochodowy Podnośnik Komplet 2 sztuki 3 T Kraft&amp;Dele</name>
-    <quantity>0</quantity>
+    <quantity>8</quantity>
     <ean>5903957011721</ean>
     <sku>KD1987</sku>
     <category_name></category_name>
@@ -3427,7 +3427,7 @@
   <product>
     <product_id>67635770</product_id>
     <name>KLUCZ ŁAŃCUCHOWY DO FILTRÓW OLEJU ŚCIĄGACZ FILTRA KD10540</name>
-    <quantity>250</quantity>
+    <quantity>200</quantity>
     <ean>5903175339805</ean>
     <sku>KD10540</sku>
     <category_name></category_name>
@@ -8307,7 +8307,7 @@
   <product>
     <product_id>67636198</product_id>
     <name>POMPA RĘCZNA OLEJU DO BECZKI POMPKA TŁOKOWA OLEJ KD1447</name>
-    <quantity>20</quantity>
+    <quantity>18</quantity>
     <ean>5903175338785</ean>
     <sku>KD1447</sku>
     <category_name></category_name>
@@ -9827,7 +9827,7 @@
   <product>
     <product_id>67636337</product_id>
     <name>PRZECINARKA DO PANELI LAMINOWANYCH 9" Kraft&amp;Dele</name>
-    <quantity>8</quantity>
+    <quantity>7</quantity>
     <ean>5903957007908</ean>
     <sku>KD635</sku>
     <category_name></category_name>
@@ -20643,7 +20643,7 @@
   <product>
     <product_id>67637523</product_id>
     <name>KRAFT&amp;DELE Łata Teleskopowa Niwelacyjna LIBELLA 5M + Pokrowiec</name>
-    <quantity>19</quantity>
+    <quantity>18</quantity>
     <ean>5903957013671</ean>
     <sku>KD1097</sku>
     <category_name></category_name>
@@ -26600,7 +26600,7 @@
     <sku>KD194</sku>
     <category_name>Dom i Ogród/Narzędzia/Agregaty prądotwórcze</category_name>
     <manufacturer_name>KRAFT&amp;DELE</manufacturer_name>
-    <price>2005.50</price>
+    <price>2013.00</price>
     <purchase_price></purchase_price>
     <tax_rate>23%</tax_rate>
     <weight>35.5</weight>
